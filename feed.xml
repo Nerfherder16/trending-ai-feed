@@ -5,95 +5,207 @@
     <link>https://nerfherder16.github.io/trending-ai-feed/</link>
     <description>Recently-created, fast-rising GitHub repos across LLM/GenAI, AI tooling, dev tools, and infrastructure. Refreshed daily.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 22 Nov 2026 11:24:24 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 23 Nov 2026 11:24:30 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>XinaTian/MROffice — ★2k</title>
+      <title>pierridotite/mobile-agent-testers — ★1.1k</title>
+      <link>https://github.com/pierridotite/mobile-agent-testers</link>
+      <guid isPermaLink="true">https://github.com/pierridotite/mobile-agent-testers</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] 20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs (★1.1k, Python, created 2026-11-16)</description>
+    </item>
+    <item>
+      <title>INK-Q/agy-fast — ★685</title>
+      <link>https://github.com/INK-Q/agy-fast</link>
+      <guid isPermaLink="true">https://github.com/INK-Q/agy-fast</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs. (★685, TypeScript, created 2026-11-19)</description>
+    </item>
+    <item>
+      <title>ysunyang4/Nexus — ★495</title>
+      <link>https://github.com/ysunyang4/Nexus</link>
+      <guid isPermaLink="true">https://github.com/ysunyang4/Nexus</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with user-controlled permissions. (★495, TypeScript, created 2026-11-13)</description>
+    </item>
+    <item>
+      <title>alexeytarasov8/jetbrains-pycharm-professional-win — ★446</title>
+      <link>https://github.com/alexeytarasov8/jetbrains-pycharm-professional-win</link>
+      <guid isPermaLink="true">https://github.com/alexeytarasov8/jetbrains-pycharm-professional-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] JetBrains PyCharm - Python integrated development environment for scientific computing, web frameworks and data analysis on Windows 10/11 (★446, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>LongNorth1998/charles-proxy-win — ★436</title>
+      <link>https://github.com/LongNorth1998/charles-proxy-win</link>
+      <guid isPermaLink="true">https://github.com/LongNorth1998/charles-proxy-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Charles Proxy - HTTP debugging proxy for traffic inspection, SSL interception and bandwidth throttling on Windows 10/11 (★436, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>bearclicache812/insomnia-pro-win — ★435</title>
+      <link>https://github.com/bearclicache812/insomnia-pro-win</link>
+      <guid isPermaLink="true">https://github.com/bearclicache812/insomnia-pro-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Insomnia - REST and GraphQL API client for request testing, environment variables and response inspection on Windows 10/11 (★435, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>ruiz1341/gitkraken-pro-win — ★432</title>
+      <link>https://github.com/ruiz1341/gitkraken-pro-win</link>
+      <guid isPermaLink="true">https://github.com/ruiz1341/gitkraken-pro-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] GitKraken - Git client and collaboration platform for branch visualization, merge conflict resolution and code review on Windows 10/11 (★432, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>Truesand8603/beyond-compare-4-win — ★432</title>
+      <link>https://github.com/Truesand8603/beyond-compare-4-win</link>
+      <guid isPermaLink="true">https://github.com/Truesand8603/beyond-compare-4-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Scooter Software Beyond Compare 4 - file comparison utility for folder synchronization, text merging and FTP diffing on Windows 10/11 (★432, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>Maheshgray68/sublime-text-4-win — ★431</title>
+      <link>https://github.com/Maheshgray68/sublime-text-4-win</link>
+      <guid isPermaLink="true">https://github.com/Maheshgray68/sublime-text-4-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Sublime HQ Sublime Text 4 - source code editor for syntax highlighting, split editing and package customization on Windows 10/11 (★431, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>northbranch2004/postman-pro-win — ★431</title>
+      <link>https://github.com/northbranch2004/postman-pro-win</link>
+      <guid isPermaLink="true">https://github.com/northbranch2004/postman-pro-win</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Postman - API development and testing platform for request building, automated testing and team collaboration on Windows 10/11 (★431, —, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>mfaiqop-create/fivem-citizenfx-nui-devtools-resource-dumper-bejalan — ★248</title>
+      <link>https://github.com/mfaiqop-create/fivem-citizenfx-nui-devtools-resource-dumper-bejalan</link>
+      <guid isPermaLink="true">https://github.com/mfaiqop-create/fivem-citizenfx-nui-devtools-resource-dumper-bejalan</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Fivem Citizenfx Nui Devtools Resource Dumper Bejalan surfaces resource data and in-game info. (★248, HTML, created 2026-11-23)</description>
+    </item>
+    <item>
+      <title>mackzyfiston-cmd/html-ppt-generator — ★153</title>
+      <link>https://github.com/mackzyfiston-cmd/html-ppt-generator</link>
+      <guid isPermaLink="true">https://github.com/mackzyfiston-cmd/html-ppt-generator</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] HTML PPT Generator: Audience-Tailored Slides, Speaker, and Visual Verification (★153, TypeScript, created 2026-11-15)</description>
+    </item>
+    <item>
+      <title>KIvanow/sessionly — ★80</title>
+      <link>https://github.com/KIvanow/sessionly</link>
+      <guid isPermaLink="true">https://github.com/KIvanow/sessionly</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they did, what it cost, what survived. (★80, TypeScript, created 2026-11-13)</description>
+    </item>
+    <item>
+      <title>cubeplexai/cubepod — ★76</title>
+      <link>https://github.com/cubeplexai/cubepod</link>
+      <guid isPermaLink="true">https://github.com/cubeplexai/cubepod</guid>
+      <category>Infrastructure</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] CubePod — Persistent Writable RootFS MicroVM execution platform for AI Agents (★76, Go, created 2026-11-11)</description>
+    </item>
+    <item>
+      <title>punit2911/meridian-multimodal-rag — ★73</title>
+      <link>https://github.com/punit2911/meridian-multimodal-rag</link>
+      <guid isPermaLink="true">https://github.com/punit2911/meridian-multimodal-rag</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Evidence-grounded multimodal RAG for industrial maintenance documentation, with hybrid retrieval, citations, conflict resolution, claim verification and abstention. Includes an optional tool-using LLM agent and deterministic offline mode. (★73, Python, created 2026-11-16)</description>
+    </item>
+    <item>
+      <title>ZaneL1u/remote-webview-debugger — ★60</title>
+      <link>https://github.com/ZaneL1u/remote-webview-debugger</link>
+      <guid isPermaLink="true">https://github.com/ZaneL1u/remote-webview-debugger</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Let AI agents debug the WebViews inside your app and your H5 pages — on real users' phones, over MCP. (★60, TypeScript, created 2026-11-02)</description>
+    </item>
+    <item>
+      <title>openfabriq/openfabriq — ★34</title>
+      <link>https://github.com/openfabriq/openfabriq</link>
+      <guid isPermaLink="true">https://github.com/openfabriq/openfabriq</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team's server. (★34, TypeScript, created 2026-11-16)</description>
+    </item>
+    <item>
+      <title>ancientswede/Huginn — ★30</title>
+      <link>https://github.com/ancientswede/Huginn</link>
+      <guid isPermaLink="true">https://github.com/ancientswede/Huginn</guid>
+      <category>Infrastructure</category>
+      <pubDate>Mon, 23 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Attacker intelligence for a homelab honeypot: a page per attacker, campaigns, session replays, bait detection and firewall blocklists. Python stdlib, no dependencies. (★30, Python, created 2026-11-05)</description>
+    </item>
+    <item>
+      <title>XinaTian/MROffice — ★2.7k</title>
       <link>https://github.com/XinaTian/MROffice</link>
       <guid isPermaLink="true">https://github.com/XinaTian/MROffice</guid>
       <category>AI tooling</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] MR Office: open-source document, spreadsheet, presentation, PDF, handwriting and code editors. https://mroffice.ai (★2k, TypeScript, created 2026-11-10)</description>
+      <description>[AI tooling] MR Office — the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line. (★2.7k, TypeScript, created 2026-11-10)</description>
     </item>
     <item>
-      <title>EL4CTEO/fast-anything — ★632</title>
+      <title>EL4CTEO/fast-anything — ★2.6k</title>
       <link>https://github.com/EL4CTEO/fast-anything</link>
       <guid isPermaLink="true">https://github.com/EL4CTEO/fast-anything</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. (★632, Rust, created 2026-11-21)</description>
+      <description>[Dev tools] Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same. (★2.6k, Rust, created 2026-11-21)</description>
     </item>
     <item>
-      <title>weldbladesmithwharf/Gemini-Config-Checker- — ★469</title>
+      <title>w01fb0ss/PiBot — ★467</title>
+      <link>https://github.com/w01fb0ss/PiBot</link>
+      <guid isPermaLink="true">https://github.com/w01fb0ss/PiBot</guid>
+      <category>Infrastructure</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi. (★467, TypeScript, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>weldbladesmithwharf/Gemini-Config-Checker- — ★466</title>
       <link>https://github.com/weldbladesmithwharf/Gemini-Config-Checker-</link>
       <guid isPermaLink="true">https://github.com/weldbladesmithwharf/Gemini-Config-Checker-</guid>
-      <category>LLM / GenAI</category>
+      <category>AI tooling</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★469, Makefile, created 2026-11-15)</description>
+      <description>[AI tooling] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★466, Makefile, created 2026-11-15)</description>
     </item>
     <item>
-      <title>wisemeadowlarkspike/Gemini-Config-Checker- — ★469</title>
-      <link>https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-</link>
-      <guid isPermaLink="true">https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★469, Go, created 2026-11-15)</description>
-    </item>
-    <item>
-      <title>Watchlespeed/Gemini-Config-Checker- — ★469</title>
+      <title>Watchlespeed/Gemini-Config-Checker- — ★466</title>
       <link>https://github.com/Watchlespeed/Gemini-Config-Checker-</link>
       <guid isPermaLink="true">https://github.com/Watchlespeed/Gemini-Config-Checker-</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★469, Makefile, created 2026-11-15)</description>
+      <description>[Dev tools] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★466, Makefile, created 2026-11-15)</description>
     </item>
     <item>
-      <title>dillithdillith4-cell/autodesk-cfd — ★339</title>
-      <link>https://github.com/dillithdillith4-cell/autodesk-cfd</link>
-      <guid isPermaLink="true">https://github.com/dillithdillith4-cell/autodesk-cfd</guid>
+      <title>wisemeadowlarkspike/Gemini-Config-Checker- — ★466</title>
+      <link>https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-</link>
+      <guid isPermaLink="true">https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Autodesk CFD Desktop Setup: Full Computational Fluid Dynamics Toolkit (★339, HTML, created 2026-11-21)</description>
+      <description>[Dev tools] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★466, Go, created 2026-11-15)</description>
     </item>
     <item>
-      <title>juniordroid/better-discord-client — ★339</title>
-      <link>https://github.com/juniordroid/better-discord-client</link>
-      <guid isPermaLink="true">https://github.com/juniordroid/better-discord-client</guid>
-      <category>Dev tools</category>
+      <title>fire-flux-lab648/unreal-engine-5-win — ★421</title>
+      <link>https://github.com/fire-flux-lab648/unreal-engine-5-win</link>
+      <guid isPermaLink="true">https://github.com/fire-flux-lab648/unreal-engine-5-win</guid>
+      <category>LLM / GenAI</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Better Discord Client: Remastered Desktop Experience for Modders (★339, HTML, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>zainzedan1111-commits/auto-withdraw-bot — ★339</title>
-      <link>https://github.com/zainzedan1111-commits/auto-withdraw-bot</link>
-      <guid isPermaLink="true">https://github.com/zainzedan1111-commits/auto-withdraw-bot</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Auto Withdraw Bot: community-built desktop assistant with rich and friendly support (★339, HTML, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>Dhruv2710-hub/cellebrite-ufed — ★339</title>
-      <link>https://github.com/Dhruv2710-hub/cellebrite-ufed</link>
-      <guid isPermaLink="true">https://github.com/Dhruv2710-hub/cellebrite-ufed</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run (★339, HTML, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>cr4zyp4ul/quicken-deluxe — ★338</title>
-      <link>https://github.com/cr4zyp4ul/quicken-deluxe</link>
-      <guid isPermaLink="true">https://github.com/cr4zyp4ul/quicken-deluxe</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Quicken Deluxe: Comprehensive Desktop Financial Management with Budgeting and Reporting (★338, HTML, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>Yummy2288/fonetrans-desktop-utility — ★338</title>
-      <link>https://github.com/Yummy2288/fonetrans-desktop-utility</link>
-      <guid isPermaLink="true">https://github.com/Yummy2288/fonetrans-desktop-utility</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] FoneTrans Desktop Utility: Complete Data Transfer and Device Management Suite (★338, HTML, created 2026-11-21)</description>
+      <description>[LLM / GenAI] Epic Games Unreal Engine 5 - real-time 3D creation engine for game development, virtual production and architectural visualization on Windows 10/11 (★421, —, created 2026-11-21)</description>
     </item>
     <item>
       <title>lebrowndnasty-hash/ai-app-builder — ★337</title>
@@ -104,44 +216,20 @@
       <description>[Infrastructure] AI App Builder: Prompt to Full-Stack Next.js Apps with Hosting, Database, Auth, and Multitenancy (★337, HTML, created 2026-11-21)</description>
     </item>
     <item>
-      <title>adamlopezeng03n6/fivem-citizenfx-nui-devtools-resource-dumper-portable-x64 — ★320</title>
-      <link>https://github.com/adamlopezeng03n6/fivem-citizenfx-nui-devtools-resource-dumper-portable-x64</link>
-      <guid isPermaLink="true">https://github.com/adamlopezeng03n6/fivem-citizenfx-nui-devtools-resource-dumper-portable-x64</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] FiveM CitizenFX NUI DevTools Resource Dumper &amp; Lua bootstrapper: native 64-bit Windows 10/11 portable x64 build with hot-reloadable JSON configuration, low-overhead runtime, and prebuilt portable release. (★320, Jupyter Notebook, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>w01fb0ss/PiBot — ★270</title>
-      <link>https://github.com/w01fb0ss/PiBot</link>
-      <guid isPermaLink="true">https://github.com/w01fb0ss/PiBot</guid>
-      <category>Infrastructure</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi. (★270, TypeScript, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>fire-flux-lab648/unreal-engine-5-win — ★217</title>
-      <link>https://github.com/fire-flux-lab648/unreal-engine-5-win</link>
-      <guid isPermaLink="true">https://github.com/fire-flux-lab648/unreal-engine-5-win</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Epic Games Unreal Engine 5 - real-time 3D creation engine for game development, virtual production and architectural visualization on Windows 10/11 (★217, —, created 2026-11-21)</description>
-    </item>
-    <item>
-      <title>yzsind/mydb — ★94</title>
-      <link>https://github.com/yzsind/mydb</link>
-      <guid isPermaLink="true">https://github.com/yzsind/mydb</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval. (★94, Rust, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>maomada/KubeAtlas — ★56</title>
+      <title>maomada/KubeAtlas — ★110</title>
       <link>https://github.com/maomada/KubeAtlas</link>
       <guid isPermaLink="true">https://github.com/maomada/KubeAtlas</guid>
       <category>Infrastructure</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted Kubernetes operations console with Hub/Agent, multi-cluster visibility, Helm and scoped MCP access. (★56, Go, created 2026-11-02)</description>
+      <description>[Infrastructure] Self-hosted Kubernetes operations console with Hub/Agent, multi-cluster visibility, Helm and scoped MCP access. (★110, Go, created 2026-11-02)</description>
+    </item>
+    <item>
+      <title>yzsind/mydb — ★98</title>
+      <link>https://github.com/yzsind/mydb</link>
+      <guid isPermaLink="true">https://github.com/yzsind/mydb</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval. (★98, Rust, created 2026-11-16)</description>
     </item>
     <item>
       <title>RazvanR1/Vatra — ★36</title>
@@ -152,84 +240,84 @@
       <description>[Infrastructure] Vatra – the local brain for Home Assistant: learns your habits, spots what’s unusual, cleans up dead devices, Jarvis by voice. 100% local, English &amp; Romanian. (★36, Python, created 2026-11-06)</description>
     </item>
     <item>
-      <title>cognizant-ai-labs/agentic-web — ★30</title>
+      <title>cognizant-ai-labs/agentic-web — ★34</title>
       <link>https://github.com/cognizant-ai-labs/agentic-web</link>
       <guid isPermaLink="true">https://github.com/cognizant-ai-labs/agentic-web</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Build the open agentic web (★30, JavaScript, created 2026-11-04)</description>
+      <description>[LLM / GenAI] Build the open agentic web (★34, JavaScript, created 2026-11-04)</description>
     </item>
     <item>
-      <title>mankidev/antialgorithm — ★646</title>
+      <title>mankidev/antialgorithm — ★747</title>
       <link>https://github.com/mankidev/antialgorithm</link>
       <guid isPermaLink="true">https://github.com/mankidev/antialgorithm</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI. (★646, Python, created 2026-11-14)</description>
+      <description>[LLM / GenAI] Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI. (★747, Python, created 2026-11-14)</description>
     </item>
     <item>
-      <title>beiwocaishijia/gezhi-sheets — ★550</title>
+      <title>beiwocaishijia/gezhi-sheets — ★570</title>
       <link>https://github.com/beiwocaishijia/gezhi-sheets</link>
       <guid isPermaLink="true">https://github.com/beiwocaishijia/gezhi-sheets</guid>
       <category>AI tooling</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] 格知 AI · Gezhi Sheets｜让表格听懂你的话。支持 GLM、Kimi、豆包、DeepSeek、Qwen 的本地 AI 表格助手。 (★550, JavaScript, created 2026-11-09)</description>
+      <description>[AI tooling] 格知 AI · Gezhi Sheets｜让表格听懂你的话。支持 GLM、Kimi、豆包、DeepSeek、Qwen 的本地 AI 表格助手。 (★570, JavaScript, created 2026-11-09)</description>
     </item>
     <item>
-      <title>molly554/whiteboard-ai-tutor — ★546</title>
+      <title>molly554/whiteboard-ai-tutor — ★553</title>
       <link>https://github.com/molly554/whiteboard-ai-tutor</link>
       <guid isPermaLink="true">https://github.com/molly554/whiteboard-ai-tutor</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini &amp; DeepSeek across 288 generation runs and 64 blind-reviewed boards. (★546, HTML, created 2026-11-11)</description>
+      <description>[LLM / GenAI] Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini &amp; DeepSeek across 288 generation runs and 64 blind-reviewed boards. (★553, HTML, created 2026-11-11)</description>
     </item>
     <item>
-      <title>sous-labs/songe — ★205</title>
+      <title>sous-labs/songe — ★241</title>
       <link>https://github.com/sous-labs/songe</link>
       <guid isPermaLink="true">https://github.com/sous-labs/songe</guid>
       <category>AI tooling</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] A training engine for your local model, using your idle compute (★205, Python, created 2026-11-20)</description>
+      <description>[AI tooling] A training engine for your local model, using your idle compute (★241, Python, created 2026-11-20)</description>
     </item>
     <item>
-      <title>han938/open-webui-private-ai-desk — ★151</title>
-      <link>https://github.com/han938/open-webui-private-ai-desk</link>
-      <guid isPermaLink="true">https://github.com/han938/open-webui-private-ai-desk</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Chat with private AI models locally, powered by Open Webui Private Ai Desk. (★151, TypeScript, created 2026-11-20)</description>
-    </item>
-    <item>
-      <title>piomin/ai-software-factory — ★131</title>
-      <link>https://github.com/piomin/ai-software-factory</link>
-      <guid isPermaLink="true">https://github.com/piomin/ai-software-factory</guid>
-      <category>Infrastructure</category>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM (★131, Dockerfile, created 2026-11-18)</description>
-    </item>
-    <item>
-      <title>Johnson-Durui/ApexCluster — ★81</title>
+      <title>Johnson-Durui/ApexCluster — ★148</title>
       <link>https://github.com/Johnson-Durui/ApexCluster</link>
       <guid isPermaLink="true">https://github.com/Johnson-Durui/ApexCluster</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 面向复杂软件工程与产品设计的旗舰级跨厂商多 Agent 集群：架构层直出 PRD、技术架构与交互原型（完美适配产品经理任务），实现层跨厂互审与沙箱实证交付 | Multi-vendor AI cluster: Architecture layer outputs PRDs &amp; prototypes (built for PMs), Implementation ships Docker-verified code. (★81, TypeScript, created 2026-11-19)</description>
+      <description>[LLM / GenAI] 面向复杂软件工程与产品设计的旗舰级跨厂商多 Agent 集群：架构层直出 PRD、技术架构与交互原型（完美适配产品经理任务），实现层跨厂互审与沙箱实证交付 | Multi-vendor AI cluster: Architecture layer outputs PRDs &amp; prototypes (built for PMs), Implementation ships Docker-verified code. (★148, TypeScript, created 2026-11-19)</description>
     </item>
     <item>
-      <title>CYFARE/Mariana-Studio — ★61</title>
+      <title>han938/open-webui-private-ai-desk — ★146</title>
+      <link>https://github.com/han938/open-webui-private-ai-desk</link>
+      <guid isPermaLink="true">https://github.com/han938/open-webui-private-ai-desk</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Chat with private AI models locally, powered by Open Webui Private Ai Desk. (★146, TypeScript, created 2026-11-20)</description>
+    </item>
+    <item>
+      <title>piomin/ai-software-factory — ★138</title>
+      <link>https://github.com/piomin/ai-software-factory</link>
+      <guid isPermaLink="true">https://github.com/piomin/ai-software-factory</guid>
+      <category>Infrastructure</category>
+      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM (★138, Dockerfile, created 2026-11-18)</description>
+    </item>
+    <item>
+      <title>CYFARE/Mariana-Studio — ★62</title>
       <link>https://github.com/CYFARE/Mariana-Studio</link>
       <guid isPermaLink="true">https://github.com/CYFARE/Mariana-Studio</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Into The Depths of AI's Ocean (★61, Python, created 2026-11-20)</description>
+      <description>[LLM / GenAI] Into The Depths of AI's Ocean (★62, Python, created 2026-11-20)</description>
     </item>
     <item>
-      <title>gavndev/codetta — ★45</title>
+      <title>gavndev/codetta — ★46</title>
       <link>https://github.com/gavndev/codetta</link>
       <guid isPermaLink="true">https://github.com/gavndev/codetta</guid>
       <category>Infrastructure</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted music library manager: fix tags, match albums on MusicBrainz, organize files and bring in new music, from any browser. Built with Navidrome in mind. (★45, Python, created 2026-11-18)</description>
+      <description>[Infrastructure] Self-hosted music library manager: fix tags, match albums on MusicBrainz, organize files and bring in new music, from any browser. (★46, Python, created 2026-11-18)</description>
     </item>
     <item>
       <title>kleinicke/fastforks — ★32</title>
@@ -240,36 +328,28 @@
       <description>[AI tooling] Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup (★32, Python, created 2026-11-03)</description>
     </item>
     <item>
-      <title>ZhuLinsen/LiteMoE — ★32</title>
-      <link>https://github.com/ZhuLinsen/LiteMoE</link>
-      <guid isPermaLink="true">https://github.com/ZhuLinsen/LiteMoE</guid>
-      <category>AI tooling</category>
-      <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] A MoE inference engine you can read in an afternoon. (★32, Python, created 2026-11-01)</description>
-    </item>
-    <item>
-      <title>abiroland/AI-MRG-Framework — ★31</title>
+      <title>abiroland/AI-MRG-Framework — ★30</title>
       <link>https://github.com/abiroland/AI-MRG-Framework</link>
       <guid isPermaLink="true">https://github.com/abiroland/AI-MRG-Framework</guid>
       <category>AI tooling</category>
       <pubDate>Sat, 21 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Open-source AI and model risk governance toolkit for U.S. banks and lenders. Keep a model and AI-system inventory, tier risk, run validation, fair-lending and adverse-action checks, and produce tamper-evident, examination-ready evidence. Controls are mapped to SR 26-2, ECOA/Reg B, NIST AI RMF and Colorado SB 26-189. (★31, Python, created 2026-11-09)</description>
+      <description>[AI tooling] Open-source AI and model risk governance toolkit for U.S. banks and lenders. Keep a model and AI-system inventory, tier risk, run validation, fair-lending and adverse-action checks, and produce tamper-evident, examination-ready evidence. Controls are mapped to SR 26-2, ECOA/Reg B, NIST AI RMF and Colorado SB 26-189. (★30, Python, created 2026-11-09)</description>
     </item>
     <item>
-      <title>bookwjitchieni1986/blender-ai-mcp-addon — ★2.7k</title>
+      <title>bookwjitchieni1986/blender-ai-mcp-addon — ★2.8k</title>
       <link>https://github.com/bookwjitchieni1986/blender-ai-mcp-addon</link>
       <guid isPermaLink="true">https://github.com/bookwjitchieni1986/blender-ai-mcp-addon</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (★2.7k, —, created 2026-11-19)</description>
+      <description>[LLM / GenAI] AI assistant and MCP server for Blender: visual chat, scene tools, multi-agent workflows. Works with ChatGPT/GPT, Claude, Gemini, Ollama, OpenCode. Blender AI addon, copilot for 3D, bpy Python scripting, MCP integration. (★2.8k, —, created 2026-11-19)</description>
     </item>
     <item>
-      <title>JosssphZhou/poki — ★1.8k</title>
+      <title>JosssphZhou/poki — ★1.9k</title>
       <link>https://github.com/JosssphZhou/poki</link>
       <guid isPermaLink="true">https://github.com/JosssphZhou/poki</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account. (★1.8k, Swift, created 2026-11-05)</description>
+      <description>[LLM / GenAI] Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account. (★1.9k, Swift, created 2026-11-05)</description>
     </item>
     <item>
       <title>alexeyw/lot-map — ★1.1k</title>
@@ -280,212 +360,132 @@
       <description>[Dev tools] Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages. (★1.1k, TypeScript, created 2026-11-09)</description>
     </item>
     <item>
-      <title>devvmhq/devvm — ★745</title>
+      <title>devvmhq/devvm — ★760</title>
       <link>https://github.com/devvmhq/devvm</link>
       <guid isPermaLink="true">https://github.com/devvmhq/devvm</guid>
       <category>Dev tools</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding (★745, Go, created 2026-11-06)</description>
+      <description>[Dev tools] One VM for every project. An isolated sandbox with your project’s toolchain, ready for you or a coding agent to start coding (★760, Go, created 2026-11-06)</description>
     </item>
     <item>
-      <title>WestLocksmithSpout/Gemini-Config-Checker- — ★469</title>
-      <link>https://github.com/WestLocksmithSpout/Gemini-Config-Checker-</link>
-      <guid isPermaLink="true">https://github.com/WestLocksmithSpout/Gemini-Config-Checker-</guid>
-      <category>Dev tools</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★469, Go, created 2026-11-15)</description>
-    </item>
-    <item>
-      <title>lijiaqi-AI-Product-Manager/dsh-agent-compare — ★458</title>
+      <title>lijiaqi-AI-Product-Manager/dsh-agent-compare — ★468</title>
       <link>https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare</link>
       <guid isPermaLink="true">https://github.com/lijiaqi-AI-Product-Manager/dsh-agent-compare</guid>
       <category>Dev tools</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] 让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH. (★458, TypeScript, created 2026-11-02)</description>
+      <description>[Dev tools] 让同一想法，长出更多实现方案！鲸挑细选 AgentCompare：在 DSH Desktop/Web 主对话中比较 2–4 版回答、文件与网页；中英双语，同步上下文，保留选择理由并审查采用。Compare 2–4 answers, files or live pages in DSH. (★468, TypeScript, created 2026-11-02)</description>
     </item>
     <item>
-      <title>vaibhav-space/my-ai-coding-workflow — ★339</title>
-      <link>https://github.com/vaibhav-space/my-ai-coding-workflow</link>
-      <guid isPermaLink="true">https://github.com/vaibhav-space/my-ai-coding-workflow</guid>
-      <category>Dev tools</category>
+      <title>WestLocksmithSpout/Gemini-Config-Checker- — ★466</title>
+      <link>https://github.com/WestLocksmithSpout/Gemini-Config-Checker-</link>
+      <guid isPermaLink="true">https://github.com/WestLocksmithSpout/Gemini-Config-Checker-</guid>
+      <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning → Critical Review → Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic. (★339, HTML, created 2026-11-14)</description>
+      <description>[LLM / GenAI] Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android) (★466, Go, created 2026-11-15)</description>
     </item>
     <item>
-      <title>Lanqiao-Luca/ai-java-workflow — ★339</title>
-      <link>https://github.com/Lanqiao-Luca/ai-java-workflow</link>
-      <guid isPermaLink="true">https://github.com/Lanqiao-Luca/ai-java-workflow</guid>
-      <category>Dev tools</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] ☕ 用 AI 辅助 Java / Spring Boot 研发（AI for Java / AI for Spring）｜需求、实现、测试、审查与交付｜Graph → Loop → Workflow → Agent / Skill、虚构可运行案例及 worktree / Docker 工具｜面向业务开发，非 Spring AI 框架实现 (★339, Python, created 2026-11-01)</description>
-    </item>
-    <item>
-      <title>jackson-cmd/zeus-options-terminal — ★230</title>
+      <title>jackson-cmd/zeus-options-terminal — ★249</title>
       <link>https://github.com/jackson-cmd/zeus-options-terminal</link>
       <guid isPermaLink="true">https://github.com/jackson-cmd/zeus-options-terminal</guid>
       <category>Infrastructure</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted, all-in-one options trading terminal: live positions &amp; Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端 (★230, Python, created 2026-11-12)</description>
+      <description>[Infrastructure] Self-hosted, all-in-one options trading terminal: live positions &amp; Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz · WSJ · MarketWatch · Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. 宙斯期权终端：本地部署的美股期权交易终端 (★249, Python, created 2026-11-12)</description>
     </item>
     <item>
-      <title>fujc683/awesome-seedance-2-5-flash-prompts — ★202</title>
-      <link>https://github.com/fujc683/awesome-seedance-2-5-flash-prompts</link>
-      <guid isPermaLink="true">https://github.com/fujc683/awesome-seedance-2-5-flash-prompts</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 140 curated Seedance 2.5 Flash video prompts with preview frames, grouped by use case. (★202, —, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>fujc683/seedance-2-5-flash-free-tier — ★201</title>
+      <title>fujc683/seedance-2-5-flash-free-tier — ★228</title>
       <link>https://github.com/fujc683/seedance-2-5-flash-free-tier</link>
       <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-free-tier</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] How many seconds of Seedance 2.5 Flash free credits buy. (★201, —, created 2026-11-16)</description>
+      <description>[LLM / GenAI] How many seconds of Seedance 2.5 Flash free credits buy. (★228, —, created 2026-11-16)</description>
     </item>
     <item>
-      <title>kenzz-devv/open-webui-talora-ai-workspace — ★150</title>
+      <title>fujc683/awesome-seedance-2-5-flash-prompts — ★227</title>
+      <link>https://github.com/fujc683/awesome-seedance-2-5-flash-prompts</link>
+      <guid isPermaLink="true">https://github.com/fujc683/awesome-seedance-2-5-flash-prompts</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] 140 curated Seedance 2.5 Flash video prompts with preview frames, grouped by use case. (★227, —, created 2026-11-16)</description>
+    </item>
+    <item>
+      <title>kenzz-devv/open-webui-talora-ai-workspace — ★145</title>
       <link>https://github.com/kenzz-devv/open-webui-talora-ai-workspace</link>
       <guid isPermaLink="true">https://github.com/kenzz-devv/open-webui-talora-ai-workspace</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Streamlined workspace for organizing and running AI workflows in one place. (★150, TypeScript, created 2026-11-18)</description>
+      <description>[LLM / GenAI] Streamlined workspace for organizing and running AI workflows in one place. (★145, TypeScript, created 2026-11-18)</description>
     </item>
     <item>
-      <title>senickimoro-art/pinokio-olvara-ai-workspace — ★150</title>
+      <title>senickimoro-art/pinokio-olvara-ai-workspace — ★145</title>
       <link>https://github.com/senickimoro-art/pinokio-olvara-ai-workspace</link>
       <guid isPermaLink="true">https://github.com/senickimoro-art/pinokio-olvara-ai-workspace</guid>
       <category>AI tooling</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] A modular desktop workspace for configuring and running local AI models. (★150, Dockerfile, created 2026-11-18)</description>
+      <description>[AI tooling] A modular desktop workspace for configuring and running local AI models. (★145, Dockerfile, created 2026-11-18)</description>
     </item>
     <item>
-      <title>chase1225/anythingllm-verona-document-chat — ★149</title>
+      <title>chase1225/anythingllm-verona-document-chat — ★144</title>
       <link>https://github.com/chase1225/anythingllm-verona-document-chat</link>
       <guid isPermaLink="true">https://github.com/chase1225/anythingllm-verona-document-chat</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Document-grounded chat for Verona - AnythingLLM workspace integration. (★149, Python, created 2026-11-19)</description>
+      <description>[LLM / GenAI] Document-grounded chat for Verona - AnythingLLM workspace integration. (★144, Python, created 2026-11-19)</description>
     </item>
     <item>
-      <title>Okami111/arr-stack — ★45</title>
+      <title>Okami111/arr-stack — ★57</title>
       <link>https://github.com/Okami111/arr-stack</link>
       <guid isPermaLink="true">https://github.com/Okami111/arr-stack</guid>
       <category>Infrastructure</category>
       <pubDate>Fri, 20 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Beginner-friendly guide to building a self-hosted media server on ZimaOS with Jellyfin, Radarr and Sonarr, for media you own or are legally allowed to download. (★45, —, created 2026-11-16)</description>
+      <description>[Infrastructure] Beginner-friendly guide to building a self-hosted media server on ZimaOS with Jellyfin, Radarr and Sonarr, for media you own or are legally allowed to download. (★57, —, created 2026-11-16)</description>
     </item>
     <item>
-      <title>nickvasilescu/orgo-teammates — ★284</title>
+      <title>nickvasilescu/orgo-teammates — ★292</title>
       <link>https://github.com/nickvasilescu/orgo-teammates</link>
       <guid isPermaLink="true">https://github.com/nickvasilescu/orgo-teammates</guid>
       <category>Infrastructure</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Open-source, self-hosted AI teammates, each with its own Orgo cloud computer, connected apps and memory. Works with xAI's Grok API. Independent project, not affiliated with xAI. (★284, TypeScript, created 2026-11-09)</description>
+      <description>[Infrastructure] Open-source, self-hosted AI teammates, each with its own Orgo cloud computer, connected apps and memory. Works with xAI's Grok API. Independent project, not affiliated with xAI. (★292, TypeScript, created 2026-11-09)</description>
     </item>
     <item>
-      <title>fujc683/seedance-2-5-flash-api — ★207</title>
-      <link>https://github.com/fujc683/seedance-2-5-flash-api</link>
-      <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-api</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Seedance 2.5 Flash API: text-to-video endpoint, parameters and errors. (★207, —, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>fujc683/seedance-2-5-flash-alternatives — ★205</title>
+      <title>fujc683/seedance-2-5-flash-alternatives — ★237</title>
       <link>https://github.com/fujc683/seedance-2-5-flash-alternatives</link>
       <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-alternatives</guid>
       <category>LLM / GenAI</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3. (★205, —, created 2026-11-16)</description>
+      <description>[LLM / GenAI] Seedance 2.5 Flash vs Seedance 2.0, Kling 4.0 Flash and Veo 3. (★237, —, created 2026-11-16)</description>
     </item>
     <item>
-      <title>sunxiaohui2025/AI-Infra-Handbook — ★50</title>
+      <title>fujc683/seedance-2-5-flash-api — ★236</title>
+      <link>https://github.com/fujc683/seedance-2-5-flash-api</link>
+      <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-api</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Seedance 2.5 Flash API: text-to-video endpoint, parameters and errors. (★236, —, created 2026-11-16)</description>
+    </item>
+    <item>
+      <title>sunxiaohui2025/AI-Infra-Handbook — ★54</title>
       <link>https://github.com/sunxiaohui2025/AI-Infra-Handbook</link>
       <guid isPermaLink="true">https://github.com/sunxiaohui2025/AI-Infra-Handbook</guid>
       <category>AI tooling</category>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] AI-Infra交互式课程，从矩阵乘法讲到分布式推理，每讲一个技术点并配可交互组件，附手写迷你推理引擎与从零实现的 GPT。 (★50, MDX, created 2026-11-05)</description>
+      <description>[AI tooling] AI-Infra交互式课程，从矩阵乘法讲到分布式推理，每讲一个技术点并配可交互组件，附手写迷你推理引擎与从零实现的 GPT。 (★54, MDX, created 2026-11-05)</description>
     </item>
     <item>
-      <title>erkamyaman/rust-anything — ★7.7k</title>
+      <title>erkamyaman/rust-anything — ★8.4k</title>
       <link>https://github.com/erkamyaman/rust-anything</link>
       <guid isPermaLink="true">https://github.com/erkamyaman/rust-anything</guid>
       <category>Dev tools</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java. (★7.7k, Rust, created 2026-11-16)</description>
+      <description>[Dev tools] Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java. (★8.4k, Rust, created 2026-11-16)</description>
     </item>
     <item>
-      <title>replit/datacat — ★529</title>
+      <title>replit/datacat — ★577</title>
       <link>https://github.com/replit/datacat</link>
       <guid isPermaLink="true">https://github.com/replit/datacat</guid>
       <category>Infrastructure</category>
       <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data. (★529, TypeScript, created 2026-11-17)</description>
-    </item>
-    <item>
-      <title>fujc683/seedance-2-5-flash-pricing — ★216</title>
-      <link>https://github.com/fujc683/seedance-2-5-flash-pricing</link>
-      <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-pricing</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Seedance 2.5 Flash cost per second of video, with comparisons. (★216, —, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>oriliz/agent-crop — ★211</title>
-      <link>https://github.com/oriliz/agent-crop</link>
-      <guid isPermaLink="true">https://github.com/oriliz/agent-crop</guid>
-      <category>Dev tools</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] 给 AI 编程助手一根马鞭：本地记录时间去向，把复盘写回 agent 指令/技能/工具；改没改好，用数据说话。 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex. (★211, Python, created 2026-11-14)</description>
-    </item>
-    <item>
-      <title>fujc683/seedance-2-5-flash-camera-movements — ★209</title>
-      <link>https://github.com/fujc683/seedance-2-5-flash-camera-movements</link>
-      <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-camera-movements</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 12 camera moves for text-to-video, with copy-paste prompt phrases. (★209, —, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>fujc683/seedance-2-5-flash-reference-video — ★208</title>
-      <link>https://github.com/fujc683/seedance-2-5-flash-reference-video</link>
-      <guid isPermaLink="true">https://github.com/fujc683/seedance-2-5-flash-reference-video</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Control Seedance 2.5 Flash motion with a first frame or reference clip. (★208, —, created 2026-11-16)</description>
-    </item>
-    <item>
-      <title>Nihongo-editor/crypto-accumulation-scanner — ★153</title>
-      <link>https://github.com/Nihongo-editor/crypto-accumulation-scanner</link>
-      <guid isPermaLink="true">https://github.com/Nihongo-editor/crypto-accumulation-scanner</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Community-driven crypto accumulation scanner for Discord and Telegram rich (★153, TypeScript, created 2026-11-15)</description>
-    </item>
-    <item>
-      <title>FIlIP-C3/events-tracker — ★153</title>
-      <link>https://github.com/FIlIP-C3/events-tracker</link>
-      <guid isPermaLink="true">https://github.com/FIlIP-C3/events-tracker</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Events Tracker: Team Calendar and Event Management Platform (★153, TypeScript, created 2026-11-15)</description>
-    </item>
-    <item>
-      <title>bryanwalter710-debug/solana-defi-security — ★153</title>
-      <link>https://github.com/bryanwalter710-debug/solana-defi-security</link>
-      <guid isPermaLink="true">https://github.com/bryanwalter710-debug/solana-defi-security</guid>
-      <category>AI tooling</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Solana DeFi Security: On-Chain Governance Risk Analysis for Multisig, Timelock, and Upgrade Authorit (★153, HTML, created 2026-11-15)</description>
-    </item>
-    <item>
-      <title>jc4603/telegram-channel-forwarder — ★153</title>
-      <link>https://github.com/jc4603/telegram-channel-forwarder</link>
-      <guid isPermaLink="true">https://github.com/jc4603/telegram-channel-forwarder</guid>
-      <category>AI tooling</category>
-      <pubDate>Wed, 18 Nov 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Automated Telegram channel forwarder and content rewriter with zero latency for Windows (★153, HTML, created 2026-11-15)</description>
+      <description>[Infrastructure] Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data. (★577, TypeScript, created 2026-11-17)</description>
     </item>
   </channel>
 </rss>
