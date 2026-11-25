@@ -1,6 +1,6 @@
 {
-  "updated": "2026-11-24",
-  "generated": "2026-11-24 11:24 UTC",
+  "updated": "2026-11-25",
+  "generated": "2026-11-25 11:24 UTC",
   "window_days": 30,
   "buckets": [
     "LLM / GenAI",
@@ -10,50 +10,32 @@
   ],
   "repos": [
     {
-      "full_name": "erkamyaman/safe-anything",
-      "url": "https://github.com/erkamyaman/safe-anything",
-      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
-      "language": "Rust",
-      "stars": 563,
+      "full_name": "RMvdesi/obsidian-prism",
+      "url": "https://github.com/RMvdesi/obsidian-prism",
+      "description": "Optical UI, damped-spring choreography, 512K shallow-water vial, pixel mascots & dual-mode thought suite for Antigravity (GPL-3.0)",
+      "language": "JavaScript",
+      "stars": 516,
       "topics": [
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "cli",
-        "codex",
-        "cursor",
-        "devsecops",
-        "mcp"
+        "antigravity",
+        "desktop-customization",
+        "developer-tools",
+        "gplv3",
+        "optical-ui",
+        "spring-animation",
+        "theme",
+        "ui-theme"
       ],
       "bucket": "Dev tools",
-      "created_at": "2026-11-22",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
+      "created_at": "2026-11-17",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-25"
     },
     {
-      "full_name": "thesysdev/opendashboards",
-      "url": "https://github.com/thesysdev/opendashboards",
-      "description": "Open Source Claude Dashboards",
-      "language": "TypeScript",
-      "stars": 480,
-      "topics": [
-        "ai",
-        "analytics",
-        "claude",
-        "dashboard",
-        "dashboards"
-      ],
-      "bucket": "AI tooling",
-      "created_at": "2026-11-06",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "Violetnyudress/Gemini-Config-Checker-",
-      "url": "https://github.com/Violetnyudress/Gemini-Config-Checker-",
+      "full_name": "WinnerSpecialist/Gemini-Config-Checker-",
+      "url": "https://github.com/WinnerSpecialist/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-      "language": "Go",
-      "stars": 464,
+      "language": "Makefile",
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -67,14 +49,14 @@
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-15",
       "pushed_at": "2026-11-15",
-      "first_seen": "2026-11-24"
+      "first_seen": "2026-11-25"
     },
     {
-      "full_name": "VortexHostFeel/Gemini-Config-Checker-",
-      "url": "https://github.com/VortexHostFeel/Gemini-Config-Checker-",
+      "full_name": "weldbladesmithwharf/Gemini-Config-Checker-",
+      "url": "https://github.com/weldbladesmithwharf/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -85,9 +67,213 @@
         "gemeni",
         "gemeni-checker"
       ],
-      "bucket": "AI tooling",
+      "bucket": "LLM / GenAI",
       "created_at": "2026-11-15",
       "pushed_at": "2026-11-15",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "youssefco1999-hash/aiseesoft-launch-pro",
+      "url": "https://github.com/youssefco1999-hash/aiseesoft-launch-pro",
+      "description": "Aiseesoft Launch Pro: Desktop Utility for Aiseesoft Unlocker Operations",
+      "language": "HTML",
+      "stars": 339,
+      "topics": [
+        "aiseesoft-fonelab-for-ios",
+        "aiseesoft-fonelab-for-whatsapp-recovery",
+        "automation",
+        "desktop",
+        "detector-de-silencio-en-radioboss",
+        "developer-tools",
+        "glarysoft-malware-hunter-recommendations",
+        "open-source"
+      ],
+      "bucket": "Dev tools",
+      "created_at": "2026-11-21",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "cloveric/tarobird",
+      "url": "https://github.com/cloveric/tarobird",
+      "description": "Codex, Claude Code, DeepSeek and other agent CLIs on your computer, together in one desktop & mobile IM. Work and vibe code with AI agents, built for everyday people. Resume CLI sessions on your phone. 12 chats side by side. Multi-Bot groups and workflows. Goals split into tasks. Bots message each other. Computers join one private network.",
+      "language": "TypeScript",
+      "stars": 262,
+      "topics": [
+        "agent-orchestration",
+        "ai-agents",
+        "ai-assistant",
+        "antigravity",
+        "claude-code",
+        "codex",
+        "codex-cli",
+        "deepseek"
+      ],
+      "bucket": "Infrastructure",
+      "created_at": "2026-11-05",
+      "pushed_at": "2026-11-24",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "mackzyfiston-cmd/html-ppt-generator",
+      "url": "https://github.com/mackzyfiston-cmd/html-ppt-generator",
+      "description": "HTML PPT Generator: Audience-Tailored Slides, Speaker, and Visual Verification",
+      "language": "TypeScript",
+      "stars": 153,
+      "topics": [
+        "agent-skill",
+        "chatgpt",
+        "chrome-extension",
+        "context-management",
+        "design-to-code",
+        "human-in-the-loop",
+        "illustration",
+        "image-analysis"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-15",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "KaelLee335/enterprise-support-agent-v2",
+      "url": "https://github.com/KaelLee335/enterprise-support-agent-v2",
+      "description": "\u9762\u5411\u7535\u5546\u552e\u540e\u573a\u666f\u7684 Python Agent \u5168\u6808\u6f14\u793a\uff1aFastAPI\u3001SQLite\u3001LangChain/LangGraph\u3001Chroma RAG\u3001Vue \u4e0e Langfuse\u3002\u6db5\u76d6\u79df\u6237\u6743\u9650\u3001\u4eba\u5de5\u5ba1\u6279\u3001MockShop/\u7269\u6d41\u96c6\u6210\u4e0e\u8bc4\u4f30\u3002",
+      "language": "Python",
+      "stars": 142,
+      "topics": [
+        "ai-agent",
+        "chroma",
+        "customer-support",
+        "docker",
+        "ecommerce",
+        "fastapi",
+        "github-actions",
+        "langchain"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-16",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "tartini-ai/agent-traffic-analytics",
+      "url": "https://github.com/tartini-ai/agent-traffic-analytics",
+      "description": "AgentCake: self-hosted session replay that shows whether your website visits come from humans or AI agents.",
+      "language": "Python",
+      "stars": 108,
+      "topics": [
+        "agent-traffic-analytics",
+        "agentcake",
+        "agentic-analytics",
+        "agentic-browser",
+        "agentic-traffic",
+        "ai-agent-detection",
+        "ai-agent-traffic",
+        "ai-agents"
+      ],
+      "bucket": "Infrastructure",
+      "created_at": "2026-11-13",
+      "pushed_at": "2026-11-23",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "joesabbagh1/kubelearn",
+      "url": "https://github.com/joesabbagh1/kubelearn",
+      "description": "Every layer, from packet to pod. An interactive explainer that plays out what a Kubernetes cluster does, event by event.",
+      "language": "TypeScript",
+      "stars": 43,
+      "topics": [
+        "devops",
+        "interactive",
+        "k8s",
+        "kubernetes",
+        "learning"
+      ],
+      "bucket": "Infrastructure",
+      "created_at": "2026-11-23",
+      "pushed_at": "2026-11-24",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "enwove/flyx",
+      "url": "https://github.com/enwove/flyx",
+      "description": "Zero-dependency local LLM inference engine in a ~50 MB binary \u2014 native long context, tuned per GPU, built-in speculative decoding and web dashboard.",
+      "language": "C++",
+      "stars": 32,
+      "topics": [
+        "anthropic-api",
+        "cpp",
+        "cuda",
+        "gguf",
+        "inference",
+        "llm",
+        "local-llm",
+        "long-context"
+      ],
+      "bucket": "AI tooling",
+      "created_at": "2026-11-23",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "manuelgscom/rumor-village",
+      "url": "https://github.com/manuelgscom/rumor-village",
+      "description": "A rumor simulation game with an AI trained for it: 100 villagers driven by a fine-tuned local LLM, in real time on one consumer GPU (llama.cpp, CUDA or Vulkan). Offline, no accounts. Linux and Windows.",
+      "language": "JavaScript",
+      "stars": 31,
+      "topics": [
+        "agents",
+        "cpp",
+        "cuda",
+        "fine-tuning",
+        "game",
+        "gemma",
+        "gguf",
+        "llama-cpp"
+      ],
+      "bucket": "AI tooling",
+      "created_at": "2026-11-22",
+      "pushed_at": "2026-11-22",
+      "first_seen": "2026-11-25"
+    },
+    {
+      "full_name": "erkamyaman/safe-anything",
+      "url": "https://github.com/erkamyaman/safe-anything",
+      "description": "Find the holes before someone else does. A fast, 100% Rust vulnerability scanner: XSS, SQL injection, leaked secrets, dependency CVEs and AI agent setups.",
+      "language": "Rust",
+      "stars": 659,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "cli",
+        "codex",
+        "cursor",
+        "devsecops",
+        "mcp"
+      ],
+      "bucket": "Dev tools",
+      "created_at": "2026-11-22",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "full_name": "thesysdev/opendashboards",
+      "url": "https://github.com/thesysdev/opendashboards",
+      "description": "Open Source Claude Dashboards",
+      "language": "TypeScript",
+      "stars": 493,
+      "topics": [
+        "ai",
+        "analytics",
+        "claude",
+        "dashboard",
+        "dashboards"
+      ],
+      "bucket": "AI tooling",
+      "created_at": "2026-11-06",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-24"
     },
     {
@@ -95,7 +281,7 @@
       "url": "https://github.com/jackson-cmd/claude-multi-desktop",
       "description": "Run multiple Claude Desktop accounts at the same time on Mac: separate sign-ins, custom icons, one shared Claude Code setup, and sessions that message each other across accounts. brew install jackson-cmd/tap/claude-multi-desktop",
       "language": "HTML",
-      "stars": 401,
+      "stars": 414,
       "topics": [
         "account-switcher",
         "ai-agents",
@@ -116,7 +302,7 @@
       "url": "https://github.com/vaibhav-space/my-ai-coding-workflow",
       "description": "Production-grade AI coding instructions, curated skills, and a 3-stage review pipeline (Planning \u2192 Critical Review \u2192 Diff Audit) built after 4,500+ hours with AI agents. Agent-agnostic.",
       "language": "HTML",
-      "stars": 343,
+      "stars": 344,
       "topics": [
         "agentic-workflows",
         "ai-agents",
@@ -134,7 +320,7 @@
       "url": "https://github.com/Adabi0304/studioonepro7-release",
       "description": "Studioonepro7 Release: Complete Desktop Suite with All Features Included",
       "language": "HTML",
-      "stars": 340,
+      "stars": 341,
       "topics": [
         "automation",
         "desktop",
@@ -147,49 +333,7 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "juniordroid/better-discord-client",
-      "url": "https://github.com/juniordroid/better-discord-client",
-      "description": "Better Discord Client: Remastered Desktop Experience for Modders",
-      "language": "HTML",
-      "stars": 340,
-      "topics": [
-        "automation",
-        "desktop",
-        "developer-tools",
-        "open-source",
-        "python",
-        "scripts",
-        "software-engineering",
-        "system"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "Dhruv2710-hub/cellebrite-ufed",
-      "url": "https://github.com/Dhruv2710-hub/cellebrite-ufed",
-      "description": "Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run",
-      "language": "HTML",
-      "stars": 340,
-      "topics": [
-        "automation",
-        "cellebrite",
-        "cellebrite-2026",
-        "cellebrite-crack",
-        "cellebrite-free",
-        "cellebrite-setup",
-        "cellebrite-ufed",
-        "cellebrite-ufed-2026"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-24"
     },
     {
@@ -210,49 +354,49 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-24"
     },
     {
-      "full_name": "CertificateVerfication/chimera-utility",
-      "url": "https://github.com/CertificateVerfication/chimera-utility",
-      "description": "Chimera Utility: Unified Desktop Toolchain for System Management and Workflow",
+      "full_name": "juniordroid/better-discord-client",
+      "url": "https://github.com/juniordroid/better-discord-client",
+      "description": "Better Discord Client: Remastered Desktop Experience for Modders",
       "language": "HTML",
-      "stars": 339,
+      "stars": 340,
       "topics": [
         "automation",
-        "chimera",
-        "chimera-framework",
-        "chimera-linux",
-        "chimera-meta-world",
-        "chimera-tool-pro",
-        "chimera-tool-pro-spark",
-        "desktop"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "cr4zyp4ul/quicken-deluxe",
-      "url": "https://github.com/cr4zyp4ul/quicken-deluxe",
-      "description": "Quicken Deluxe: Comprehensive Desktop Financial Management with Budgeting and Reporting",
-      "language": "HTML",
-      "stars": 339,
-      "topics": [
-        "automation",
+        "desktop",
         "developer-tools",
-        "free-quicken-download",
         "open-source",
         "python",
-        "quicken",
-        "quicken-2026",
-        "quicken-classic-download"
+        "scripts",
+        "software-engineering",
+        "system"
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "full_name": "Dhruv2710-hub/cellebrite-ufed",
+      "url": "https://github.com/Dhruv2710-hub/cellebrite-ufed",
+      "description": "Cellebrite UFED: Complete Forensic Suite with Full Toolset, Ready to Run",
+      "language": "HTML",
+      "stars": 340,
+      "topics": [
+        "automation",
+        "cellebrite",
+        "cellebrite-2026",
+        "cellebrite-crack",
+        "cellebrite-free",
+        "cellebrite-setup",
+        "cellebrite-ufed",
+        "cellebrite-ufed-2026"
+      ],
+      "bucket": "Dev tools",
+      "created_at": "2026-11-21",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-24"
     },
     {
@@ -260,7 +404,7 @@
       "url": "https://github.com/Nihilist-ZIO/prompt-library",
       "description": "95 \u6761 AI \u56fe\u50cf / \u89c6\u9891\u63d0\u793a\u8bcd\u5e93\uff0c\u516d\u5927\u7c7b\uff0c\u542b Excel \u603b\u8868\u4e0e\u5165\u5e93\u811a\u672c",
       "language": "Python",
-      "stars": 158,
+      "stars": 162,
       "topics": [
         "ai-art",
         "chinese",
@@ -273,7 +417,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-04",
-      "pushed_at": "2026-11-16",
+      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-24"
     },
     {
@@ -281,7 +425,7 @@
       "url": "https://github.com/sirioberati/ai-filmmaking-camera-control-seedance-2-5",
       "description": "AI filmmaking camera control with Seedance 2.5 and three.js: direct the camera with a reference video. 137 cinematic camera moves and templates, prompts, Tein MCP and API setup. Get a Seedance 2.5 key: https://tein.ai",
       "language": "TypeScript",
-      "stars": 157,
+      "stars": 160,
       "topics": [
         "ai-filmmaking",
         "ai-video",
@@ -298,32 +442,11 @@
       "first_seen": "2026-11-24"
     },
     {
-      "full_name": "SodovaFo7/claude-code-unlimited",
-      "url": "https://github.com/SodovaFo7/claude-code-unlimited",
-      "description": "Rotate Claude Code sessions automatically. Never hit the limit again.",
-      "language": "C++",
-      "stars": 68,
-      "topics": [
-        "ai",
-        "ai-agents",
-        "ai-tools",
-        "anthropic",
-        "automation",
-        "claude",
-        "claude-cli",
-        "claude-code"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-23",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
       "full_name": "brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "url": "https://github.com/brainintelli/BioSignal-Guided-LLM-Reinforcement-Learning",
       "description": "Biosignal-guided reinforcement learning for LLM agents: offline organoid neural recordings as policy inputs in a Godot survival game, with paired evaluation.",
       "language": "Python",
-      "stars": 60,
+      "stars": 142,
       "topics": [
         "biosignals",
         "electrophysiology",
@@ -340,11 +463,32 @@
       "first_seen": "2026-11-24"
     },
     {
+      "full_name": "yijiejiang/kaogong-school",
+      "url": "https://github.com/yijiejiang/kaogong-school",
+      "description": "\u672c\u5730\u4f18\u5148\u7684\u8003\u516c\uff08\u516c\u52a1\u5458\u8003\u8bd5 / \u56fd\u8003 / \u7701\u8003\uff09\u591a\u667a\u80fd\u4f53 AI \u5b66\u4e60\u7cfb\u7edf\uff1a\u8d44\u6599\u89e3\u6790\u3001\u77e5\u8bc6\u6316\u6398\u3001\u6280\u80fd\u5730\u56fe\u3001RAG \u95ee\u7b54\u3001AI \u51fa\u5377\u6539\u5377\u4e0e\u5b66\u60c5\u95ed\u73af\u3002Self-hosted AI tutor for Chinese civil service exam prep.",
+      "language": "Python",
+      "stars": 104,
+      "topics": [
+        "ai-agents",
+        "ai-tutor",
+        "civil-service-exam",
+        "deepseek",
+        "edtech",
+        "education",
+        "exam-prep",
+        "fastapi"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-16",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-24"
+    },
+    {
       "full_name": "bluesky-social/diderot",
       "url": "https://github.com/bluesky-social/diderot",
       "description": "Search and ask across your organization's knowledge: Slack, coding-agent sessions, docs and tickets. Self-hosted.",
       "language": "Go",
-      "stars": 53,
+      "stars": 55,
       "topics": [
         "coding-agents",
         "mcp",
@@ -354,6 +498,22 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-20",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-24"
+    },
+    {
+      "full_name": "techiescamp/ckne-learning-path",
+      "url": "https://github.com/techiescamp/ckne-learning-path",
+      "description": "A complete CKNE learning path to help you pass the Certified Kubernetes Network Engineer exam on the first try. It covers every exam domain with clear study notes, practice tasks and a command cheatsheet. Pass the CKNE and level up your Kubernetes networking skills.",
+      "language": null,
+      "stars": 55,
+      "topics": [
+        "ckne",
+        "ckne-exam",
+        "kubernetes"
+      ],
+      "bucket": "Infrastructure",
+      "created_at": "2026-11-09",
       "pushed_at": "2026-11-23",
       "first_seen": "2026-11-24"
     },
@@ -377,27 +537,6 @@
       "first_seen": "2026-11-24"
     },
     {
-      "full_name": "yijiejiang/kaogong-school",
-      "url": "https://github.com/yijiejiang/kaogong-school",
-      "description": "\u672c\u5730\u4f18\u5148\u7684\u8003\u516c\uff08\u516c\u52a1\u5458\u8003\u8bd5 / \u56fd\u8003 / \u7701\u8003\uff09\u591a\u667a\u80fd\u4f53 AI \u5b66\u4e60\u7cfb\u7edf\uff1a\u8d44\u6599\u89e3\u6790\u3001\u77e5\u8bc6\u6316\u6398\u3001\u6280\u80fd\u5730\u56fe\u3001RAG \u95ee\u7b54\u3001AI \u51fa\u5377\u6539\u5377\u4e0e\u5b66\u60c5\u95ed\u73af\u3002Self-hosted AI tutor for Chinese civil service exam prep.",
-      "language": "Python",
-      "stars": 49,
-      "topics": [
-        "ai-agents",
-        "ai-tutor",
-        "civil-service-exam",
-        "deepseek",
-        "edtech",
-        "education",
-        "exam-prep",
-        "fastapi"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-16",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-24"
-    },
-    {
       "full_name": "yapengl490-cmd/order-policy-assistant",
       "url": "https://github.com/yapengl490-cmd/order-policy-assistant",
       "description": "\u9762\u5411\u4e70\u5bb6\u4e0e\u5546\u5bb6\u7684\u53ea\u8bfb\u8ba2\u5355\u548c\u552e\u540e\u6838\u67e5\u52a9\u624b\uff1a\u6838\u5bf9\u9000\u6b3e\u91d1\u989d\u3001\u5339\u914d\u9002\u7528\u653f\u7b56\uff0c\u5e76\u4e3a\u91d1\u989d\u53d8\u5316\u63d0\u4f9b\u53ef\u8ffd\u6eaf\u4f9d\u636e\u3002",
@@ -415,44 +554,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-19",
-      "pushed_at": "2026-11-23",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "techiescamp/ckne-learning-path",
-      "url": "https://github.com/techiescamp/ckne-learning-path",
-      "description": "A complete CKNE learning path to help you pass the Certified Kubernetes Network Engineer exam on the first try. It covers every exam domain with clear study notes, practice tasks and a command cheatsheet. Pass the CKNE and level up your Kubernetes networking skills.",
-      "language": null,
-      "stars": 41,
-      "topics": [
-        "ckne",
-        "ckne-exam",
-        "kubernetes"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-09",
-      "pushed_at": "2026-11-23",
-      "first_seen": "2026-11-24"
-    },
-    {
-      "full_name": "simranjeet97/AI_Engineer_Roadmap_2027",
-      "url": "https://github.com/simranjeet97/AI_Engineer_Roadmap_2027",
-      "description": "A 10-week, staff-level curriculum and engineering roadmap focused on LLM inference systems, serving physics, custom kernels, disaggregated architectures, and production optimization.",
-      "language": "Jupyter Notebook",
-      "stars": 40,
-      "topics": [
-        "ai-engineering",
-        "distributed-systems",
-        "kubernetes",
-        "llm-inference",
-        "ml-systems",
-        "pagedattention",
-        "sglang",
-        "vllm"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-07",
-      "pushed_at": "2026-11-08",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-24"
     },
     {
@@ -460,7 +562,7 @@
       "url": "https://github.com/pierridotite/mobile-agent-testers",
       "description": "20 AI testers on 20 different phones, in parallel, on GitHub's free runners: Claude Code agents on iOS Simulators and Android emulators that find broken flows, translation, layout and accessibility bugs",
       "language": "Python",
-      "stars": 1642,
+      "stars": 2059,
       "topics": [
         "accessibility-testing",
         "ai-agents",
@@ -481,7 +583,7 @@
       "url": "https://github.com/INK-Q/agy-fast",
       "description": "Non-invasive MCP accelerator plugin for Google Antigravity (CLI/Desktop/IDE): cuts LLM turns (-34%), token quota (-31%), and upload traffic (-40%) without affecting native UI or diffs.",
       "language": "TypeScript",
-      "stars": 858,
+      "stars": 1411,
       "topics": [
         "ai-agent",
         "ai-coding",
@@ -494,7 +596,7 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-19",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-23"
     },
     {
@@ -502,7 +604,7 @@
       "url": "https://github.com/ysunyang4/Nexus",
       "description": "Connect web AI assistants to local files, terminals, Git, and desktop tools through MCP, with user-controlled permissions.",
       "language": "TypeScript",
-      "stars": 499,
+      "stars": 504,
       "topics": [
         "ai-agent",
         "browser-extension",
@@ -514,7 +616,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-13",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-23"
     },
     {
@@ -522,7 +624,7 @@
       "url": "https://github.com/KIvanow/sessionly",
       "description": "Lab-neutral, local-first ledger for Claude Code, Codex, Cursor and Grok sessions: what they did, what it cost, what survived.",
       "language": "TypeScript",
-      "stars": 143,
+      "stars": 190,
       "topics": [
         "ai-agents",
         "ai-coding",
@@ -535,7 +637,7 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-13",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-23"
     },
     {
@@ -543,7 +645,7 @@
       "url": "https://github.com/cubeplexai/cubepod",
       "description": "CubePod \u2014 Persistent Writable RootFS MicroVM execution platform for AI Agents",
       "language": "Go",
-      "stars": 79,
+      "stars": 80,
       "topics": [
         "agent-sandbox",
         "cloud-hypervisor",
@@ -556,7 +658,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-11",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-23"
     },
     {
@@ -581,32 +683,11 @@
       "first_seen": "2026-11-23"
     },
     {
-      "full_name": "openfabriq/openfabriq",
-      "url": "https://github.com/openfabriq/openfabriq",
-      "description": "Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team's server.",
-      "language": "TypeScript",
-      "stars": 35,
-      "topics": [
-        "ai-agents",
-        "claude-code",
-        "claude-code-plugin",
-        "claude-plugins",
-        "devtools",
-        "github-automation",
-        "mcp",
-        "self-hosted"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-16",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-23"
-    },
-    {
       "full_name": "ancientswede/Huginn",
       "url": "https://github.com/ancientswede/Huginn",
       "description": "Attacker intelligence for a homelab honeypot: a page per attacker, campaigns, session replays, bait detection and firewall blocklists. Python stdlib, no dependencies.",
       "language": "Python",
-      "stars": 33,
+      "stars": 38,
       "topics": [
         "blocklist",
         "cowrie",
@@ -623,11 +704,32 @@
       "first_seen": "2026-11-23"
     },
     {
+      "full_name": "openfabriq/openfabriq",
+      "url": "https://github.com/openfabriq/openfabriq",
+      "description": "Your AI software factory, as code: agents that triage, implement, review and fix your GitHub repository, described in readable files and run with Claude Code on your machine or your team's server.",
+      "language": "TypeScript",
+      "stars": 36,
+      "topics": [
+        "ai-agents",
+        "claude-code",
+        "claude-code-plugin",
+        "claude-plugins",
+        "devtools",
+        "github-automation",
+        "mcp",
+        "self-hosted"
+      ],
+      "bucket": "Dev tools",
+      "created_at": "2026-11-16",
+      "pushed_at": "2026-11-24",
+      "first_seen": "2026-11-23"
+    },
+    {
       "full_name": "XinaTian/MROffice",
       "url": "https://github.com/XinaTian/MROffice",
       "description": "MR Office \u2014 the open-source editors of the AI office suite closest to Microsoft Office: documents, spreadsheets, presentations, PDF and code in the browser. Copilot in every editor edits real Word, Excel and PowerPoint files with you; an MCP server lets Claude, ChatGPT, Cursor and Codex create and edit them; embed it in your app with one line.",
       "language": "TypeScript",
-      "stars": 3514,
+      "stars": 4491,
       "topics": [
         "ai",
         "ai-agent",
@@ -640,7 +742,7 @@
       ],
       "bucket": "AI tooling",
       "created_at": "2026-11-10",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-22"
     },
     {
@@ -648,7 +750,7 @@
       "url": "https://github.com/EL4CTEO/fast-anything",
       "description": "Don't rewrite it in Rust. Rewrite the 5% that's slow: profile Python, Node or Ruby apps, port the hot functions with your coding agent, prove they behave the same.",
       "language": "Rust",
-      "stars": 3413,
+      "stars": 3780,
       "topics": [
         "agent-skills",
         "ai-agents",
@@ -669,7 +771,7 @@
       "url": "https://github.com/w01fb0ss/PiBot",
       "description": "Open-source, local-first AI agent team for your desktop: multi-agent group chats, computer use, browser, MCP, routines and approvals. macOS, Windows, Linux + Android. Built on pi.",
       "language": "TypeScript",
-      "stars": 534,
+      "stars": 577,
       "topics": [
         "agent",
         "ai-agent",
@@ -682,7 +784,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-22"
     },
     {
@@ -690,7 +792,7 @@
       "url": "https://github.com/Watchlespeed/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -711,7 +813,7 @@
       "url": "https://github.com/wisemeadowlarkspike/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Go",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -745,7 +847,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-21",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-22"
     },
     {
@@ -753,7 +855,7 @@
       "url": "https://github.com/yzsind/mydb",
       "description": "A high-performance MySQL-compatible database for HTAP and AI agents  Mixed transactional and analytical workloads, with native AI retrieval.",
       "language": "Rust",
-      "stars": 102,
+      "stars": 105,
       "topics": [
         "agent",
         "data",
@@ -764,7 +866,27 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-16",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-22"
+    },
+    {
+      "full_name": "cognizant-ai-labs/agentic-web",
+      "url": "https://github.com/cognizant-ai-labs/agentic-web",
+      "description": "Build the open agentic web",
+      "language": "JavaScript",
+      "stars": 38,
+      "topics": [
+        "agentic",
+        "agents",
+        "ai",
+        "hackathon",
+        "llm",
+        "llm-agents",
+        "web"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-04",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-22"
     },
     {
@@ -772,7 +894,7 @@
       "url": "https://github.com/RazvanR1/Vatra",
       "description": "Vatra \u2013 the local brain for Home Assistant: learns your habits, spots what\u2019s unusual, cleans up dead devices, Jarvis by voice. 100% local, English & Romanian.",
       "language": "Python",
-      "stars": 36,
+      "stars": 37,
       "topics": [
         "home-assistant",
         "home-assistant-integration",
@@ -785,26 +907,6 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-06",
-      "pushed_at": "2026-11-23",
-      "first_seen": "2026-11-22"
-    },
-    {
-      "full_name": "cognizant-ai-labs/agentic-web",
-      "url": "https://github.com/cognizant-ai-labs/agentic-web",
-      "description": "Build the open agentic web",
-      "language": "JavaScript",
-      "stars": 35,
-      "topics": [
-        "agentic",
-        "agents",
-        "ai",
-        "hackathon",
-        "llm",
-        "llm-agents",
-        "web"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-04",
       "pushed_at": "2026-11-24",
       "first_seen": "2026-11-22"
     },
@@ -813,7 +915,7 @@
       "url": "https://github.com/mankidev/antialgorithm",
       "description": "Agent skill that steers the model away from its first, most average pick in creative work: names, ideas, logo, posters, UI.",
       "language": "Python",
-      "stars": 800,
+      "stars": 857,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -827,6 +929,26 @@
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-14",
       "pushed_at": "2026-11-20",
+      "first_seen": "2026-11-21"
+    },
+    {
+      "full_name": "sous-labs/songe",
+      "url": "https://github.com/sous-labs/songe",
+      "description": "A training engine for your local model, using your idle compute",
+      "language": "Python",
+      "stars": 790,
+      "topics": [
+        "coding-agents",
+        "distillation",
+        "fine-tuning",
+        "llm",
+        "local-llm",
+        "lora",
+        "mlx"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-20",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-21"
     },
     {
@@ -853,7 +975,7 @@
       "url": "https://github.com/molly554/whiteboard-ai-tutor",
       "description": "Open-source whiteboard AI tutor with animated lessons and interactive playback. Compare Claude, Gemini & DeepSeek across 288 generation runs and 64 blind-reviewed boards.",
       "language": "HTML",
-      "stars": 558,
+      "stars": 567,
       "topics": [
         "ai-teacher",
         "ai-teaching",
@@ -870,52 +992,11 @@
       "first_seen": "2026-11-21"
     },
     {
-      "full_name": "sous-labs/songe",
-      "url": "https://github.com/sous-labs/songe",
-      "description": "A training engine for your local model, using your idle compute",
-      "language": "Python",
-      "stars": 361,
-      "topics": [
-        "coding-agents",
-        "distillation",
-        "fine-tuning",
-        "llm",
-        "local-llm",
-        "lora",
-        "mlx"
-      ],
-      "bucket": "AI tooling",
-      "created_at": "2026-11-20",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "full_name": "Johnson-Durui/ApexCluster",
-      "url": "https://github.com/Johnson-Durui/ApexCluster",
-      "description": "\u9762\u5411\u590d\u6742\u8f6f\u4ef6\u5de5\u7a0b\u4e0e\u4ea7\u54c1\u8bbe\u8ba1\u7684\u65d7\u8230\u7ea7\u8de8\u5382\u5546\u591a Agent \u96c6\u7fa4\uff1a\u67b6\u6784\u5c42\u76f4\u51fa PRD\u3001\u6280\u672f\u67b6\u6784\u4e0e\u4ea4\u4e92\u539f\u578b\uff08\u5b8c\u7f8e\u9002\u914d\u4ea7\u54c1\u7ecf\u7406\u4efb\u52a1\uff09\uff0c\u5b9e\u73b0\u5c42\u8de8\u5382\u4e92\u5ba1\u4e0e\u6c99\u7bb1\u5b9e\u8bc1\u4ea4\u4ed8 | Multi-vendor AI cluster: Architecture layer outputs PRDs & prototypes (built for PMs), Implementation ships Docker-verified code.",
-      "language": "TypeScript",
-      "stars": 159,
-      "topics": [
-        "agent-orchestration",
-        "ai-software-engineering",
-        "anthropic",
-        "autonomous-agents",
-        "cross-provider",
-        "deepseek",
-        "docker-sandbox",
-        "gemini"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-19",
-      "pushed_at": "2026-11-23",
-      "first_seen": "2026-11-21"
-    },
-    {
       "full_name": "piomin/ai-software-factory",
       "url": "https://github.com/piomin/ai-software-factory",
       "description": "AI Software Factory running on Kubernetes / OpenShift with Tekton and vLLM",
       "language": "Dockerfile",
-      "stars": 142,
+      "stars": 186,
       "topics": [
         "claude-code",
         "kubernetes",
@@ -929,11 +1010,32 @@
       "first_seen": "2026-11-21"
     },
     {
+      "full_name": "Johnson-Durui/ApexCluster",
+      "url": "https://github.com/Johnson-Durui/ApexCluster",
+      "description": "\u9762\u5411\u590d\u6742\u8f6f\u4ef6\u5de5\u7a0b\u4e0e\u4ea7\u54c1\u8bbe\u8ba1\u7684\u65d7\u8230\u7ea7\u8de8\u5382\u5546\u591a Agent \u96c6\u7fa4\uff1a\u67b6\u6784\u5c42\u76f4\u51fa PRD\u3001\u6280\u672f\u67b6\u6784\u4e0e\u4ea4\u4e92\u539f\u578b\uff08\u5b8c\u7f8e\u9002\u914d\u4ea7\u54c1\u7ecf\u7406\u4efb\u52a1\uff09\uff0c\u5b9e\u73b0\u5c42\u8de8\u5382\u4e92\u5ba1\u4e0e\u6c99\u7bb1\u5b9e\u8bc1\u4ea4\u4ed8 | Multi-vendor AI cluster: Architecture layer outputs PRDs & prototypes (built for PMs), Implementation ships Docker-verified code.",
+      "language": "TypeScript",
+      "stars": 185,
+      "topics": [
+        "agent-orchestration",
+        "ai-software-engineering",
+        "anthropic",
+        "autonomous-agents",
+        "cross-provider",
+        "deepseek",
+        "docker-sandbox",
+        "gemini"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-19",
+      "pushed_at": "2026-11-25",
+      "first_seen": "2026-11-21"
+    },
+    {
       "full_name": "gavndev/codetta",
       "url": "https://github.com/gavndev/codetta",
       "description": "Self-hosted music library manager: fix tags, match albums on MusicBrainz, organize files and bring in new music, from any browser.",
       "language": "Python",
-      "stars": 68,
+      "stars": 74,
       "topics": [
         "beets-alternative",
         "docker",
@@ -946,7 +1048,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-18",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-21"
     },
     {
@@ -954,7 +1056,7 @@
       "url": "https://github.com/CYFARE/Mariana-Studio",
       "description": "Into The Depths of AI's Ocean",
       "language": "Python",
-      "stars": 61,
+      "stars": 62,
       "topics": [
         "agent-framework",
         "agentic-ai",
@@ -968,27 +1070,6 @@
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-20",
       "pushed_at": "2026-11-23",
-      "first_seen": "2026-11-21"
-    },
-    {
-      "full_name": "kleinicke/fastforks",
-      "url": "https://github.com/kleinicke/fastforks",
-      "description": "Faster versions of published vision models behind one API. With optional custom kernels for even bigger speedup",
-      "language": "Python",
-      "stars": 32,
-      "topics": [
-        "computer-vision",
-        "cuda",
-        "depth-estimation",
-        "dinov3",
-        "inference",
-        "metal",
-        "object-detection",
-        "pytorch"
-      ],
-      "bucket": "AI tooling",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-21"
     },
     {
@@ -1017,7 +1098,7 @@
       "url": "https://github.com/JosssphZhou/poki",
       "description": "Poki uses your iPhone like you do. An open-source agent app that runs on your iPhone, reads the screen, and taps, types and swipes in real apps with your own model account.",
       "language": "Swift",
-      "stars": 1902,
+      "stars": 1996,
       "topics": [
         "ai-agents",
         "ai-assistant",
@@ -1030,7 +1111,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-05",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-20"
     },
     {
@@ -1038,7 +1119,7 @@
       "url": "https://github.com/alexeyw/lot-map",
       "description": "Lot Map for Claude Code: a live map beside the chat that shows what the agent is doing. Tool calls, model steps, hooks, skills and subagents light up as they happen. Local only, in 8 languages.",
       "language": "TypeScript",
-      "stars": 1148,
+      "stars": 1161,
       "topics": [
         "agent-observability",
         "ai-agents",
@@ -1059,7 +1140,7 @@
       "url": "https://github.com/devvmhq/devvm",
       "description": "One VM for every project. An isolated sandbox with your project\u2019s toolchain, ready for you or a coding agent to start coding",
       "language": "Go",
-      "stars": 772,
+      "stars": 794,
       "topics": [
         "coding-agent",
         "coding-agents",
@@ -1072,28 +1153,7 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-06",
-      "pushed_at": "2026-11-21",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "full_name": "WestLocksmithSpout/Gemini-Config-Checker-",
-      "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
-      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
-      "language": "Go",
-      "stars": 464,
-      "topics": [
-        "ai",
-        "ai-search",
-        "aichecker",
-        "chatgpt",
-        "cli",
-        "config-checker",
-        "gemeni",
-        "gemeni-checker"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-15",
-      "pushed_at": "2026-11-15",
+      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-20"
     },
     {
@@ -1118,6 +1178,27 @@
       "first_seen": "2026-11-20"
     },
     {
+      "full_name": "WestLocksmithSpout/Gemini-Config-Checker-",
+      "url": "https://github.com/WestLocksmithSpout/Gemini-Config-Checker-",
+      "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
+      "language": "Go",
+      "stars": 451,
+      "topics": [
+        "ai",
+        "ai-search",
+        "aichecker",
+        "chatgpt",
+        "cli",
+        "config-checker",
+        "gemeni",
+        "gemeni-checker"
+      ],
+      "bucket": "Dev tools",
+      "created_at": "2026-11-15",
+      "pushed_at": "2026-11-15",
+      "first_seen": "2026-11-20"
+    },
+    {
       "full_name": "fujc683/awesome-seedance-2-5-flash-prompts",
       "url": "https://github.com/fujc683/awesome-seedance-2-5-flash-prompts",
       "description": "140 curated Seedance 2.5 Flash video prompts with preview frames, grouped by use case.",
@@ -1135,7 +1216,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-16",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-20"
     },
     {
@@ -1143,7 +1224,7 @@
       "url": "https://github.com/jackson-cmd/zeus-options-terminal",
       "description": "Self-hosted, all-in-one options trading terminal: live positions & Greeks, P/L and risk, exit alerts, paper trading, stock screener, bilingual news (Finviz \u00b7 WSJ \u00b7 MarketWatch \u00b7 Benzinga), SEC filings, trade journal, MCP for AI agents. tastytrade, Alpaca, Public or a CSV. \u5b99\u65af\u671f\u6743\u7ec8\u7aef\uff1a\u672c\u5730\u90e8\u7f72\u7684\u7f8e\u80a1\u671f\u6743\u4ea4\u6613\u7ec8\u7aef",
       "language": "Python",
-      "stars": 260,
+      "stars": 286,
       "topics": [
         "alpaca",
         "benzinga",
@@ -1156,49 +1237,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-12",
-      "pushed_at": "2026-11-13",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "full_name": "kenzz-devv/open-webui-talora-ai-workspace",
-      "url": "https://github.com/kenzz-devv/open-webui-talora-ai-workspace",
-      "description": "Streamlined workspace for organizing and running AI workflows in one place.",
-      "language": "TypeScript",
-      "stars": 68,
-      "topics": [
-        "chat",
-        "chatbot",
-        "generative-ai",
-        "gguf",
-        "inference",
-        "large-language-models",
-        "llm",
-        "llm-inference"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-18",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-20"
-    },
-    {
-      "full_name": "senickimoro-art/pinokio-olvara-ai-workspace",
-      "url": "https://github.com/senickimoro-art/pinokio-olvara-ai-workspace",
-      "description": "A modular desktop workspace for configuring and running local AI models.",
-      "language": "Dockerfile",
-      "stars": 68,
-      "topics": [
-        "automation",
-        "chat",
-        "chatbot",
-        "chatbots",
-        "generative-ai",
-        "gguf",
-        "inference",
-        "language-models"
-      ],
-      "bucket": "AI tooling",
-      "created_at": "2026-11-18",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-20"
     },
     {
@@ -1206,7 +1245,7 @@
       "url": "https://github.com/Okami111/arr-stack",
       "description": "Beginner-friendly guide to building a self-hosted media server on ZimaOS with Jellyfin, Radarr and Sonarr, for media you own or are legally allowed to download.",
       "language": null,
-      "stars": 65,
+      "stars": 74,
       "topics": [
         "arr-stac",
         "beginner-friendly",
@@ -1220,6 +1259,27 @@
       "bucket": "Infrastructure",
       "created_at": "2026-11-16",
       "pushed_at": "2026-11-16",
+      "first_seen": "2026-11-20"
+    },
+    {
+      "full_name": "kenzz-devv/open-webui-talora-ai-workspace",
+      "url": "https://github.com/kenzz-devv/open-webui-talora-ai-workspace",
+      "description": "Streamlined workspace for organizing and running AI workflows in one place.",
+      "language": "TypeScript",
+      "stars": 48,
+      "topics": [
+        "chat",
+        "chatbot",
+        "generative-ai",
+        "gguf",
+        "inference",
+        "large-language-models",
+        "llm",
+        "llm-inference"
+      ],
+      "bucket": "AI tooling",
+      "created_at": "2026-11-18",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-20"
     },
     {
@@ -1269,7 +1329,7 @@
       "url": "https://github.com/nickvasilescu/orgo-teammates",
       "description": "Open-source, self-hosted AI teammates, each with its own Orgo cloud computer, connected apps and memory. Works with xAI's Grok API. Independent project, not affiliated with xAI.",
       "language": "TypeScript",
-      "stars": 294,
+      "stars": 298,
       "topics": [
         "ai-agents",
         "composio",
@@ -1288,7 +1348,7 @@
       "url": "https://github.com/sunxiaohui2025/AI-Infra-Handbook",
       "description": "AI-Infra\u4ea4\u4e92\u5f0f\u8bfe\u7a0b\uff0c\u4ece\u77e9\u9635\u4e58\u6cd5\u8bb2\u5230\u5206\u5e03\u5f0f\u63a8\u7406\uff0c\u6bcf\u8bb2\u4e00\u4e2a\u6280\u672f\u70b9\u5e76\u914d\u53ef\u4ea4\u4e92\u7ec4\u4ef6\uff0c\u9644\u624b\u5199\u8ff7\u4f60\u63a8\u7406\u5f15\u64ce\u4e0e\u4ece\u96f6\u5b9e\u73b0\u7684 GPT\u3002",
       "language": "MDX",
-      "stars": 55,
+      "stars": 58,
       "topics": [
         "ai",
         "astro",
@@ -1301,7 +1361,7 @@
       ],
       "bucket": "AI tooling",
       "created_at": "2026-11-05",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-19"
     },
     {
@@ -1309,7 +1369,7 @@
       "url": "https://github.com/erkamyaman/rust-anything",
       "description": "Rewrite your whole app in Rust, one piece at a time, checked against the original's recorded behavior at every step. CLIs, HTTP servers and libraries in TypeScript, Python, C, Go, Ruby and Java.",
       "language": "Rust",
-      "stars": 9005,
+      "stars": 9419,
       "topics": [
         "agent-skills",
         "claude-code",
@@ -1322,7 +1382,7 @@
       ],
       "bucket": "Dev tools",
       "created_at": "2026-11-16",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1330,7 +1390,7 @@
       "url": "https://github.com/replit/datacat",
       "description": "Self-hosted observability: metrics, logs, traces, dashboards and alerts. Stores data in PostgreSQL or ClickHouse. Accepts OpenTelemetry data.",
       "language": "TypeScript",
-      "stars": 602,
+      "stars": 609,
       "topics": [
         "alerting",
         "apm",
@@ -1343,7 +1403,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-17",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1414,7 +1474,7 @@
       "url": "https://github.com/oriliz/agent-crop",
       "description": "\u7ed9 AI \u7f16\u7a0b\u52a9\u624b\u4e00\u6839\u9a6c\u97ad\uff1a\u672c\u5730\u8bb0\u5f55\u65f6\u95f4\u53bb\u5411\uff0c\u628a\u590d\u76d8\u5199\u56de agent \u6307\u4ee4/\u6280\u80fd/\u5de5\u5177\uff1b\u6539\u6ca1\u6539\u597d\uff0c\u7528\u6570\u636e\u8bf4\u8bdd\u3002 | A whip for coding agents: local timing, red-line nudges, and an evidence-backed, auditable self-improvement loop. DSH / Claude Code / Codex.",
       "language": "Python",
-      "stars": 305,
+      "stars": 322,
       "topics": [
         "agent-evaluation",
         "agent-observability",
@@ -1448,7 +1508,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1469,7 +1529,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1490,7 +1550,7 @@
       ],
       "bucket": "AI tooling",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1511,7 +1571,7 @@
       ],
       "bucket": "AI tooling",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1532,7 +1592,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1553,7 +1613,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-15",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1561,7 +1621,7 @@
       "url": "https://github.com/hackclub/orchard",
       "description": "Open-source, self-hosted Deployment Platform. Deploy from Git to your own server with one command.",
       "language": "TypeScript",
-      "stars": 135,
+      "stars": 139,
       "topics": [
         "deployment",
         "docker",
@@ -1574,7 +1634,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-17",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1582,7 +1642,7 @@
       "url": "https://github.com/talgent-work/workbench",
       "description": "Open-source managed agents you host yourself: your own AI Agent for real work, every Work in its own sandbox on your infrastructure.",
       "language": "Go",
-      "stars": 113,
+      "stars": 124,
       "topics": [
         "agent-orchestration",
         "agent-platform",
@@ -1595,7 +1655,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-06",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-18"
     },
     {
@@ -1603,7 +1663,7 @@
       "url": "https://github.com/sybil-solutions/inference-optimisation-skill",
       "description": "Agent skill for hill-climbing local LLM serving speed (decode, speculative decoding, prefill, KV, startup, TTFT) on any hardware and quantization",
       "language": "Python",
-      "stars": 2389,
+      "stars": 2649,
       "topics": [
         "agent-skill",
         "benchmarking",
@@ -1622,7 +1682,7 @@
       "url": "https://github.com/TIGER-AI-Lab/WebsiteBench",
       "description": "Can AI agents rebuild websites through browser exploration?",
       "language": "Python",
-      "stars": 705,
+      "stars": 739,
       "topics": [
         "agent-evaluation",
         "ai",
@@ -1643,7 +1703,7 @@
       "url": "https://github.com/DuskBotAI/duskbot",
       "description": "Free Grok Bot alternative that runs on your own models. Use the ChatGPT, Claude, or Grok subscription you already pay for, and get a team of bots each with its own memory and computer.",
       "language": "TypeScript",
-      "stars": 584,
+      "stars": 600,
       "topics": [
         "ai-assistants",
         "claude-code",
@@ -1656,7 +1716,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-05",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-17"
     },
     {
@@ -1664,7 +1724,7 @@
       "url": "https://github.com/aryamandarda/tamserve",
       "description": "Live, multi-camera object tracking with SAM3, SAM 2 and EdgeTAM, on one GPU or many. One model per GPU serves every camera: faster than the original code, about 4x less GPU memory, the same accuracy.",
       "language": "Python",
-      "stars": 282,
+      "stars": 283,
       "topics": [
         "batching",
         "computer-vision",
@@ -1685,7 +1745,7 @@
       "url": "https://github.com/gabrielbuzziv/emissor-nfse-nacional",
       "description": "Emissor de NFS-e direto na API do Sistema Nacional NFS-e, sem custo por nota, rodando na sua conta da Cloudflare.",
       "language": "TypeScript",
-      "stars": 273,
+      "stars": 279,
       "topics": [
         "cloudflare-workers",
         "nfse",
@@ -1703,7 +1763,7 @@
       "url": "https://github.com/Domush/antigravity-plugin-context-mode",
       "description": "Reduce context size by 90%+ *and* make your agent smarter. Antigravity Context Mode is a local-first plugin built specifically for the Google Antigravity App. It prevents terminal commands, build logs, and multi-megabyte files from flooding your conversation history, saving thousands of tokens per turn and stopping \"agent amnesia\" in its tracks.",
       "language": "JavaScript",
-      "stars": 132,
+      "stars": 139,
       "topics": [
         "agy",
         "agy-plugin",
@@ -1742,7 +1802,7 @@
       "url": "https://github.com/restordinaryjoint/python-script-cradle",
       "description": "Cradle of small Python automation scripts \u2014 files, mail, scraping.",
       "language": null,
-      "stars": 90,
+      "stars": 88,
       "topics": [
         "automation",
         "devtools",
@@ -1778,7 +1838,7 @@
       "url": "https://github.com/Dodaios/ste80-humanizer",
       "description": "STE80 Humanizer: agent skill that removes AI tells and rewrites text 80% of the way to ASD-STE100 (Simplified Technical English), the method Andrej Karpathy shared.",
       "language": "Python",
-      "stars": 1113,
+      "stars": 1129,
       "topics": [
         "agent-skills",
         "ai-writing",
@@ -1791,7 +1851,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-09",
-      "pushed_at": "2026-11-18",
+      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-16"
     },
     {
@@ -1799,7 +1859,7 @@
       "url": "https://github.com/YellowLaborerMarket/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 467,
+      "stars": 454,
       "topics": [
         "ai",
         "ai-search",
@@ -1820,7 +1880,7 @@
       "url": "https://github.com/weightcashiercupola/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 465,
+      "stars": 452,
       "topics": [
         "ai",
         "ai-search",
@@ -1841,7 +1901,7 @@
       "url": "https://github.com/WireProvostPucker/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1862,7 +1922,7 @@
       "url": "https://github.com/TypeTyrantScheme/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1883,7 +1943,7 @@
       "url": "https://github.com/WingDataVacuum/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1904,7 +1964,7 @@
       "url": "https://github.com/WindGatorRise37/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1925,7 +1985,7 @@
       "url": "https://github.com/TrooperFilter/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1946,7 +2006,7 @@
       "url": "https://github.com/WharfBoulderColander/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1967,7 +2027,7 @@
       "url": "https://github.com/TurtleReside/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Go",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -1988,7 +2048,7 @@
       "url": "https://github.com/VisionWormStudio/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Go",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -2009,7 +2069,7 @@
       "url": "https://github.com/Visionbeyondtrack/Gemini-Config-Checker-",
       "description": "Chain region scanner: find proxy configs that get you into Google AI Studio and Gemini (signed-in browser check, anti-DPI, Windows/macOS/Linux/Android)",
       "language": "Makefile",
-      "stars": 464,
+      "stars": 451,
       "topics": [
         "ai",
         "ai-search",
@@ -2030,7 +2090,7 @@
       "url": "https://github.com/jackulau/coding.sh",
       "description": "Open-source, local-first observability and evals for AI agents: see what Claude Code, Codex, Cursor and others did and what it cost.",
       "language": "TypeScript",
-      "stars": 166,
+      "stars": 149,
       "topics": [
         "agent-evals",
         "agent-observability",
@@ -2043,7 +2103,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-07",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-16"
     },
     {
@@ -2051,7 +2111,7 @@
       "url": "https://github.com/Timaga/noda-local-ai-notes",
       "description": "Local-first AI note-taking app for Windows: Markdown notes, a personal knowledge base, knowledge graph, semantic search and chat with cited sources.",
       "language": "JavaScript",
-      "stars": 104,
+      "stars": 105,
       "topics": [
         "ai-notes",
         "desktop-app",
@@ -2072,7 +2132,7 @@
       "url": "https://github.com/ConvergeNode/k8s-homelab-sailor",
       "description": "Homelab k8s sailor log \u2014 ingress, storage classes and upgrades.",
       "language": null,
-      "stars": 93,
+      "stars": 92,
       "topics": [
         "devops",
         "homelab",
@@ -2090,7 +2150,7 @@
       "url": "https://github.com/mit-han-lab/EvolvingInfra",
       "description": "An inference framework that adapt to diverse and dynamic agent workloads",
       "language": "Python",
-      "stars": 184,
+      "stars": 188,
       "topics": [
         "distributed-systems",
         "llm",
@@ -2099,6 +2159,27 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-10",
+      "pushed_at": "2026-11-24",
+      "first_seen": "2026-11-15"
+    },
+    {
+      "full_name": "martian56/tessery",
+      "url": "https://github.com/martian56/tessery",
+      "description": "Self-hosted platform to design software systems visually, generate their code and deploy them from development to production.",
+      "language": "TypeScript",
+      "stars": 55,
+      "topics": [
+        "code-generation",
+        "devops",
+        "docker",
+        "internal-developer-platform",
+        "kubernetes",
+        "opentelemetry",
+        "platform-engineering",
+        "react"
+      ],
+      "bucket": "Infrastructure",
+      "created_at": "2026-11-12",
       "pushed_at": "2026-11-24",
       "first_seen": "2026-11-15"
     },
@@ -2124,27 +2205,6 @@
       "first_seen": "2026-11-15"
     },
     {
-      "full_name": "martian56/tessery",
-      "url": "https://github.com/martian56/tessery",
-      "description": "Self-hosted platform to design software systems visually, generate their code and deploy them from development to production.",
-      "language": "TypeScript",
-      "stars": 53,
-      "topics": [
-        "code-generation",
-        "devops",
-        "docker",
-        "internal-developer-platform",
-        "kubernetes",
-        "opentelemetry",
-        "platform-engineering",
-        "react"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-12",
-      "pushed_at": "2026-11-18",
-      "first_seen": "2026-11-15"
-    },
-    {
       "full_name": "sourpatchdad/patchboard",
       "url": "https://github.com/sourpatchdad/patchboard",
       "description": "Self-hosted homelab dashboard and start page. Finds your Docker apps, shows what needs you, and puts the fix one click away: containers, Sonarr, Radarr, downloads, Home Assistant, wall tablets and e-ink.",
@@ -2162,7 +2222,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-04",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-15"
     },
     {
@@ -2170,7 +2230,7 @@
       "url": "https://github.com/hyperionaidev/smolmaxxing",
       "description": "maxxing the ability to run different LLMs on the smallest devices possible",
       "language": "C",
-      "stars": 1123,
+      "stars": 1125,
       "topics": [
         "edge-ai",
         "llama-cpp",
@@ -2183,7 +2243,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-04",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-14"
     },
     {
@@ -2191,7 +2251,7 @@
       "url": "https://github.com/rivet-dev/open-orange",
       "description": "Run Cloudflare Workers and Durable Objects unchanged on AWS, GCP, Azure or your own servers.",
       "language": "TypeScript",
-      "stars": 817,
+      "stars": 867,
       "topics": [
         "cloudflare",
         "cloudflare-workers",
@@ -2204,7 +2264,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-12",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-24",
       "first_seen": "2026-11-14"
     },
     {
@@ -2233,7 +2293,7 @@
       "url": "https://github.com/ATLURI0001/target-reconciliation-service",
       "description": "Kubernetes-native reliability control plane orchestrating policy-driven reconciliation, automated workload recovery, failure remediation, and auditable infrastructure operations.",
       "language": "Go",
-      "stars": 72,
+      "stars": 73,
       "topics": [
         "cloud-native",
         "gitops",
@@ -2254,7 +2314,7 @@
       "url": "https://github.com/serveroshq/panel",
       "description": "The open source ServerOS panel: one place to run the Linux servers you already own.",
       "language": "PHP",
-      "stars": 1196,
+      "stars": 1203,
       "topics": [
         "agpl",
         "control-panel",
@@ -2267,7 +2327,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-09",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-13"
     },
     {
@@ -2275,7 +2335,7 @@
       "url": "https://github.com/jackson-cmd/risk-aware-trading-agents",
       "description": "AI trading agents for US stocks with news backtesting that can't see the future: a public LLM trading agent leaderboard (rta-bench-1), frozen point-in-time 2020/2022/2026 markets (prices, VIX, news), a look-ahead check on every run, LLM agents over MCP, and paper/live trading on 10 brokers. \u98ce\u9669\u611f\u77e5\u7f8e\u80a1\u4ea4\u6613\u667a\u80fd\u4f53 \u00b7 \u65b0\u95fb\u56de\u6d4b \u00b7 LLM \u699c\u5355",
       "language": "Python",
-      "stars": 475,
+      "stars": 480,
       "topics": [
         "ai-trading",
         "algorithmic-trading",
@@ -2288,7 +2348,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-12",
-      "pushed_at": "2026-11-20",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-13"
     },
     {
@@ -2317,7 +2377,7 @@
       "url": "https://github.com/agentes-chat/agentes-chat",
       "description": "Open-source, self-hosted Slack alternative where your team and AI agents work together in channels and DMs. Agents run on Claude, ChatGPT/Codex, Gemini or Grok, with MCP tools, their own computer and browser, routines, memory and approvals. Web, desktop and phone apps. Docker Compose + Postgres. AGPL-3.0.",
       "language": "TypeScript",
-      "stars": 2006,
+      "stars": 2033,
       "topics": [
         "agentic-ai",
         "ai-agents",
@@ -2330,7 +2390,7 @@
       ],
       "bucket": "LLM / GenAI",
       "created_at": "2026-11-09",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-12"
     },
     {
@@ -2372,7 +2432,26 @@
       ],
       "bucket": "AI tooling",
       "created_at": "2026-11-10",
-      "pushed_at": "2026-11-23",
+      "pushed_at": "2026-11-24",
+      "first_seen": "2026-11-11"
+    },
+    {
+      "full_name": "bookleme/bookleme",
+      "url": "https://github.com/bookleme/bookleme",
+      "description": "\u8bfb\u4e86\u4e48\uff08BookLeme\uff09\u00b7 \u628a\u4e00\u672c\u4e66\u7f16\u8bd1\u6210 Agent Skill \u2014\u2014 \u53cc\u5f15\u64ce + \u53ef\u63d2\u62d4\u4f53\u88c1\u63d2\u4ef6 + \u9010\u5b57\u5fe0\u5b9e\u5ea6\u56de\u9a8c",
+      "language": "Python",
+      "stars": 212,
+      "topics": [
+        "agent-skills",
+        "book-to-skill",
+        "document-processing",
+        "knowledge-management",
+        "llm",
+        "prompt-engineering"
+      ],
+      "bucket": "LLM / GenAI",
+      "created_at": "2026-11-09",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-11"
     },
     {
@@ -2380,7 +2459,7 @@
       "url": "https://github.com/ValidatorStack/solana-vigil",
       "description": "Solana validator health in 60 seconds: score, leader duties, rewards, disk forecast, Prometheus. One static binary, read-only, never touches your keys.",
       "language": "Go",
-      "stars": 212,
+      "stars": 196,
       "topics": [
         "alerting",
         "alpenglow",
@@ -2394,25 +2473,6 @@
       "bucket": "Infrastructure",
       "created_at": "2026-11-10",
       "pushed_at": "2026-11-10",
-      "first_seen": "2026-11-11"
-    },
-    {
-      "full_name": "bookleme/bookleme",
-      "url": "https://github.com/bookleme/bookleme",
-      "description": "\u8bfb\u4e86\u4e48\uff08BookLeme\uff09\u00b7 \u628a\u4e00\u672c\u4e66\u7f16\u8bd1\u6210 Agent Skill \u2014\u2014 \u53cc\u5f15\u64ce + \u53ef\u63d2\u62d4\u4f53\u88c1\u63d2\u4ef6 + \u9010\u5b57\u5fe0\u5b9e\u5ea6\u56de\u9a8c",
-      "language": "Python",
-      "stars": 196,
-      "topics": [
-        "agent-skills",
-        "book-to-skill",
-        "document-processing",
-        "knowledge-management",
-        "llm",
-        "prompt-engineering"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-09",
-      "pushed_at": "2026-11-13",
       "first_seen": "2026-11-11"
     },
     {
@@ -2441,7 +2501,7 @@
       "url": "https://github.com/StaysUp/agentbus",
       "description": "Cross-vendor middleware for coding agents: every model call, its cost and the full conversation, through one gateway.",
       "language": "Go",
-      "stars": 78,
+      "stars": 80,
       "topics": [
         "ai-agents",
         "claude-code",
@@ -2461,7 +2521,7 @@
       "url": "https://github.com/HolyArrs/HolyArrs",
       "description": "One self-hosted app for your shows, movies and music.",
       "language": "Go",
-      "stars": 2855,
+      "stars": 2908,
       "topics": [
         "docker",
         "homelab",
@@ -2472,7 +2532,7 @@
       ],
       "bucket": "Infrastructure",
       "created_at": "2026-11-09",
-      "pushed_at": "2026-11-24",
+      "pushed_at": "2026-11-25",
       "first_seen": "2026-11-10"
     },
     {
@@ -2501,7 +2561,7 @@
       "url": "https://github.com/HimanshuMohanty-Git24/gitaviswa",
       "description": "GitaVi\u015bva (\u0917\u0940\u0924\u093e\u0935\u093f\u0936\u094d\u0935): the Bhagavad Gita as a living knowledge graph. Explore all 700 verses in 3D, read 20 classical commentaries, listen to recitations, ask a GraphRAG companion with your own free API key, and keep a private journal. Works offline.",
       "language": "Cypher",
-      "stars": 128,
+      "stars": 131,
       "topics": [
         "bhagavad-gita",
         "byok",
@@ -2516,47 +2576,6 @@
       "created_at": "2026-11-04",
       "pushed_at": "2026-11-06",
       "first_seen": "2026-11-09"
-    },
-    {
-      "full_name": "NVIDIA/nsight-perf-sdk-for-ai",
-      "url": "https://github.com/NVIDIA/nsight-perf-sdk-for-ai",
-      "description": "Always-on, low-overhead GPU and CUDA performance tracing SDK for AI workloads. C++ client APIs, CLI tools, open data model, Perfetto export.",
-      "language": "CMake",
-      "stars": 119,
-      "topics": [
-        "ai-infrastructure",
-        "cpp",
-        "cuda",
-        "developer-tools",
-        "gpu",
-        "nvidia",
-        "nvtx",
-        "observability"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-17",
-      "first_seen": "2026-11-09"
-    },
-    {
-      "full_name": "dbcaskml183-dotcom/dsh-prelude",
-      "url": "https://github.com/dbcaskml183-dotcom/dsh-prelude",
-      "description": "DeepSeek Harness (DSH) \u63d0\u793a\u8bcd\u5de5\u7a0b\u63d2\u4ef6\u3002\u5728\u8f93\u5165\u6846\u91cc\u53d1\u73b0\u9057\u6f0f\uff0c\u4ece 90 \u5f20\u65b9\u6cd5\u5361\u9009\u4e00\u53e5\u8865\u5165\uff0c\u6216\u5bf9\u7167\u539f\u7a3f\u6539\u5199\u3001\u6838\u5bf9\u5f15\u6587\u5e76\u6062\u590d\u539f\u8bdd\u3002Prompt editor for DSH with method cards, draft comparison and quote recovery.",
-      "language": "JavaScript",
-      "stars": 256,
-      "topics": [
-        "deepseek-harness",
-        "dsh",
-        "dsh-plugin",
-        "prompt-engineering",
-        "prompt-enhancement",
-        "prompt-optimizer",
-        "prompt-rewrite"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-09",
-      "first_seen": "2026-11-08"
     },
     {
       "full_name": "kawsarlog/awesome-hermes-agent",
@@ -2580,31 +2599,11 @@
       "first_seen": "2026-11-08"
     },
     {
-      "full_name": "Sandflow-ai/sand3d",
-      "url": "https://github.com/Sandflow-ai/sand3d",
-      "description": "3D modeling in Python, built for LLMs.",
-      "language": "HTML",
-      "stars": 2257,
-      "topics": [
-        "3d",
-        "blender",
-        "cad",
-        "llm",
-        "procedural-modeling",
-        "python",
-        "usd"
-      ],
-      "bucket": "LLM / GenAI",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-06"
-    },
-    {
       "full_name": "yucezerey/turkish-anti-ai-skill",
       "url": "https://github.com/yucezerey/turkish-anti-ai-skill",
       "description": "T\u00fcrk\u00e7e metinlerdeki yapay zeka izlerini (AI slop, translationese, \u00e7eviri kokan c\u00fcmle mimarisi ve TDK hatalar\u0131n\u0131) temizleyen Agent Skill ve Humanizer paketi.",
       "language": "Python",
-      "stars": 332,
+      "stars": 333,
       "topics": [
         "agent-skills",
         "ai-skills",
@@ -2619,89 +2618,6 @@
       "created_at": "2026-11-05",
       "pushed_at": "2026-11-11",
       "first_seen": "2026-11-06"
-    },
-    {
-      "full_name": "sksarvesh007/antiglaude",
-      "url": "https://github.com/sksarvesh007/antiglaude",
-      "description": "Production compatibility gateway bridge & observability platform connecting Claude Code CLI with Google Antigravity & Gemini inference models via Anthropic Messages API",
-      "language": "Python",
-      "stars": 183,
-      "topics": [
-        "ai-agent",
-        "anthropic",
-        "anthropic-api",
-        "antigravity",
-        "antigravity-proxy",
-        "claude",
-        "claude-code",
-        "claude-code-router"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-21",
-      "first_seen": "2026-11-06"
-    },
-    {
-      "full_name": "KKKKhazix/agent-autoloop",
-      "url": "https://github.com/KKKKhazix/agent-autoloop",
-      "description": "\u8ba9\u4f60\u7684\u547d\u4ee4\u884c Agent \u5728\u540e\u53f0\u81ea\u5df1\u63a5\u6d3b\u3001\u81ea\u5df1\u8ddf\u8fdb\u5230\u5e95\uff1b\u5e73\u65f6\u4e0d\u70e6\u4f60\uff0c\u9047\u5230\u62ff\u4e0d\u51c6\u7684\u4e8b\u624d\u53d1\u5361\u7247\u627e\u4f60\u62cd\u677f\u3002",
-      "language": "TypeScript",
-      "stars": 6455,
-      "topics": [
-        "ai-agents",
-        "automation",
-        "claude-code",
-        "cli",
-        "codex",
-        "event-driven",
-        "mcp",
-        "nodejs"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-24",
-      "first_seen": "2026-11-04"
-    },
-    {
-      "full_name": "govijr/terminal-mac",
-      "url": "https://github.com/govijr/terminal-mac",
-      "description": "Entire MacOS running in your terminal.",
-      "language": "Swift",
-      "stars": 2943,
-      "topics": [
-        "cli",
-        "gui",
-        "macos",
-        "shell",
-        "swift",
-        "terminal",
-        "tui"
-      ],
-      "bucket": "Dev tools",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-10",
-      "first_seen": "2026-11-04"
-    },
-    {
-      "full_name": "noon-at-cgn/geforce-sriov",
-      "url": "https://github.com/noon-at-cgn/geforce-sriov",
-      "description": "Enable SR-IOV vGPU for consumer Ampere and Ada GeForce cards.",
-      "language": "C",
-      "stars": 203,
-      "topics": [
-        "dkms",
-        "geforce",
-        "gpu-virtualization",
-        "homelab",
-        "kvm",
-        "linux-kernel",
-        "nvidia",
-        "proxmox"
-      ],
-      "bucket": "Infrastructure",
-      "created_at": "2026-11-03",
-      "pushed_at": "2026-11-22",
-      "first_seen": "2026-11-04"
     }
   ]
 }
