@@ -5,47 +5,111 @@
     <link>https://nerfherder16.github.io/trending-ai-feed/</link>
     <description>Recently-created, fast-rising GitHub repos across LLM/GenAI, AI tooling, dev tools, and infrastructure. Refreshed daily.</description>
     <language>en</language>
-    <lastBuildDate>Wed, 09 Dec 2026 11:24:43 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 11:24:39 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>DominikScholz/walzer — ★540</title>
+      <title>mingzi206-gh/GemBridge — ★304</title>
+      <link>https://github.com/mingzi206-gh/GemBridge</link>
+      <guid isPermaLink="true">https://github.com/mingzi206-gh/GemBridge</guid>
+      <category>Dev tools</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Bridge cloud AI clients (Gemini Web, Claude Web) to your local repos over HTTPS. Native Remote MCP (/mcp + OAuth 2.1), Local MCP Hub, loopback console, and automatic checkpoints in 2 Python deps. Run with uvx gembridge up. (★304, Python, created 2026-12-06)</description>
+    </item>
+    <item>
+      <title>jasonc00person/fewchat — ★303</title>
+      <link>https://github.com/jasonc00person/fewchat</link>
+      <guid isPermaLink="true">https://github.com/jasonc00person/fewchat</guid>
+      <category>Infrastructure</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Open-source, self-hosted Instagram DM automation: comment-to-DM and story automations, a visual flow builder, inbox and metrics. A Manychat alternative you run on your own Cloudflare account. (★303, TypeScript, created 2026-11-24)</description>
+    </item>
+    <item>
+      <title>banbanzhige/zeqi — ★239</title>
+      <link>https://github.com/banbanzhige/zeqi</link>
+      <guid isPermaLink="true">https://github.com/banbanzhige/zeqi</guid>
+      <category>AI tooling</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] 择栖 ZeQi · 面向普通人的免费本地 AI 求职决策工作台｜聚合 Boss直聘 / 智联 / 猎聘 / 51job/央国企/外聘网，打破市场信息不对称，查真实薪资与技能需求、量化筛岗推荐、自动蹲好岗即时推送抢先机，零代码零提示词一站搞定 AI 背调、专岗简历优化、面试备战与谈薪选 Offer。 (★239, Java, created 2026-11-30)</description>
+    </item>
+    <item>
+      <title>QuarkLocksmithDetect/AI-Engineering-Lab — ★121</title>
+      <link>https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab</link>
+      <guid isPermaLink="true">https://github.com/QuarkLocksmithDetect/AI-Engineering-Lab</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] AI Engineering Lab collects tutorials and example projects for learning about LLMs, RAG, and real-world AI agents. (★121, —, created 2026-12-09)</description>
+    </item>
+    <item>
+      <title>raingracklegive/AI-Engineering-Workshop — ★116</title>
+      <link>https://github.com/raingracklegive/AI-Engineering-Workshop</link>
+      <guid isPermaLink="true">https://github.com/raingracklegive/AI-Engineering-Workshop</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] AI Engineering Workshop brings together hands-on tutorials and projects covering LLMs, RAG, MCP, and AI agents. (★116, —, created 2026-12-09)</description>
+    </item>
+    <item>
+      <title>jatinkrmalik/typestash — ★43</title>
+      <link>https://github.com/jatinkrmalik/typestash</link>
+      <guid isPermaLink="true">https://github.com/jatinkrmalik/typestash</guid>
+      <category>Infrastructure</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Self-hosted font manager for every device you own. Host it once on your server or home lab, then browse, preview, compare and download your fonts from any browser. One Docker command. (★43, JavaScript, created 2026-11-21)</description>
+    </item>
+    <item>
+      <title>groundcover-com/kray — ★31</title>
+      <link>https://github.com/groundcover-com/kray</link>
+      <guid isPermaLink="true">https://github.com/groundcover-com/kray</guid>
+      <category>Infrastructure</category>
+      <pubDate>Thu, 10 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Kubernetes CLI &amp; MCP for AI agents. Token savings, secret redaction, and read only access, built in. (★31, Go, created 2026-11-26)</description>
+    </item>
+    <item>
+      <title>DominikScholz/walzer — ★670</title>
       <link>https://github.com/DominikScholz/walzer</link>
       <guid isPermaLink="true">https://github.com/DominikScholz/walzer</guid>
       <category>AI tooling</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed. (★540, TypeScript, created 2026-12-07)</description>
+      <description>[AI tooling] The three.js of audio: write songs in a few lines of JavaScript in a live editor, then play them in any app with a small Rust/WASM engine. AI-first and MIT-licensed. (★670, TypeScript, created 2026-12-07)</description>
     </item>
     <item>
-      <title>erkamyaman/sleepytoken — ★374</title>
+      <title>erkamyaman/sleepytoken — ★621</title>
       <link>https://github.com/erkamyaman/sleepytoken</link>
       <guid isPermaLink="true">https://github.com/erkamyaman/sleepytoken</guid>
-      <category>AI tooling</category>
+      <category>LLM / GenAI</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. (★374, Rust, created 2026-12-08)</description>
+      <description>[LLM / GenAI] Spends your leftover AI tokens while you sleep, turning the ideas in your notes into projects. (★621, Rust, created 2026-12-08)</description>
     </item>
     <item>
-      <title>mocasus/relay-hub — ★341</title>
+      <title>mocasus/relay-hub — ★343</title>
       <link>https://github.com/mocasus/relay-hub</link>
       <guid isPermaLink="true">https://github.com/mocasus/relay-hub</guid>
       <category>Infrastructure</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord (★341, TypeScript, created 2026-12-06)</description>
+      <description>[Infrastructure] Self-hosted multi-platform auto-post hub routing X and RSS feeds to WhatsApp Channels, Telegram, and Discord (★343, TypeScript, created 2026-12-06)</description>
     </item>
     <item>
-      <title>QuantGeekDev/awesome-ai-archviz — ★141</title>
-      <link>https://github.com/QuantGeekDev/awesome-ai-archviz</link>
-      <guid isPermaLink="true">https://github.com/QuantGeekDev/awesome-ai-archviz</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough. (★141, —, created 2026-12-01)</description>
-    </item>
-    <item>
-      <title>Kiteretsu77/CodecOPSD — ★139</title>
+      <title>Kiteretsu77/CodecOPSD — ★146</title>
       <link>https://github.com/Kiteretsu77/CodecOPSD</link>
       <guid isPermaLink="true">https://github.com/Kiteretsu77/CodecOPSD</guid>
       <category>LLM / GenAI</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image &amp; more (★139, Python, created 2026-11-22)</description>
+      <description>[LLM / GenAI] Drop redundant condition tokens, keep the quality, generate faster on H3-Ref2VA + H3-Image &amp; more (★146, Python, created 2026-11-22)</description>
+    </item>
+    <item>
+      <title>QuantGeekDev/awesome-ai-archviz — ★142</title>
+      <link>https://github.com/QuantGeekDev/awesome-ai-archviz</link>
+      <guid isPermaLink="true">https://github.com/QuantGeekDev/awesome-ai-archviz</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] A curated list of open-source and source-available AI tools for architectural visualization: photo → plan → 3D → render → walkthrough. (★142, —, created 2026-12-01)</description>
+    </item>
+    <item>
+      <title>Future-Proof-DS/mlops-for-data-scientists — ★122</title>
+      <link>https://github.com/Future-Proof-DS/mlops-for-data-scientists</link>
+      <guid isPermaLink="true">https://github.com/Future-Proof-DS/mlops-for-data-scientists</guid>
+      <category>AI tooling</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently. (★122, Python, created 2026-12-06)</description>
     </item>
     <item>
       <title>sampkirsnitic1986/quietwire — ★116</title>
@@ -56,28 +120,20 @@
       <description>[Infrastructure] A private DNS shield for your whole home: blocks ads, trackers and malicious sites on every device, encrypts lookups and adds family schedules. (★116, —, created 2026-12-07)</description>
     </item>
     <item>
-      <title>Future-Proof-DS/mlops-for-data-scientists — ★82</title>
-      <link>https://github.com/Future-Proof-DS/mlops-for-data-scientists</link>
-      <guid isPermaLink="true">https://github.com/Future-Proof-DS/mlops-for-data-scientists</guid>
-      <category>AI tooling</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Free MLOps course for data scientists. A hands-on mini course in 5 parts, from notebook to production: uv, FastAPI, Docker, MLflow, GitHub Actions and Evidently. (★82, Python, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>withabdul/eling — ★61</title>
-      <link>https://github.com/withabdul/eling</link>
-      <guid isPermaLink="true">https://github.com/withabdul/eling</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary. (★61, Rust, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>mirabase/mirabase — ★54</title>
+      <title>mirabase/mirabase — ★80</title>
       <link>https://github.com/mirabase/mirabase</link>
       <guid isPermaLink="true">https://github.com/mirabase/mirabase</guid>
       <category>LLM / GenAI</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context. (★54, TypeScript, created 2026-12-07)</description>
+      <description>[LLM / GenAI] Agentic Dropbox. Files in, memory out: people and AI agents share files, knowledge and memory in one place, and each agent gets precise context. (★80, TypeScript, created 2026-12-07)</description>
+    </item>
+    <item>
+      <title>withabdul/eling — ★69</title>
+      <link>https://github.com/withabdul/eling</link>
+      <guid isPermaLink="true">https://github.com/withabdul/eling</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Local-first, high-recall long-term memory engine for AI coding agents (Antigravity, Codex CLI, Cursor, OpenCode, and any MCP client) — built in Rust as a single SQLite-backed binary. (★69, Rust, created 2026-12-06)</description>
     </item>
     <item>
       <title>Yuchi-Wang02/ink-and-motion — ★50</title>
@@ -104,12 +160,12 @@
       <description>[LLM / GenAI] Team calendar &amp; tracker for events, talks and forums. Week and month views, forums with nested sessions, statuses and filters. Assign owners, keep the full communication history for every event. A Telegram bot powered by Claude turns forwarded invites, PDFs and posters into events and answers questions about your schedule. (★40, HTML, created 2026-11-20)</description>
     </item>
     <item>
-      <title>3546514206/dsh-qdrant — ★35</title>
+      <title>3546514206/dsh-qdrant — ★39</title>
       <link>https://github.com/3546514206/dsh-qdrant</link>
       <guid isPermaLink="true">https://github.com/3546514206/dsh-qdrant</guid>
       <category>AI tooling</category>
       <pubDate>Wed, 09 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] deepseek harness qdrant 插件 (★35, JavaScript, created 2026-11-28)</description>
+      <description>[AI tooling] deepseek harness qdrant 插件 (★39, JavaScript, created 2026-11-28)</description>
     </item>
     <item>
       <title>yizhiyanhua-ai/fireworks-branch-killer — ★34</title>
@@ -128,108 +184,100 @@
       <description>[AI tooling] A system for improving models and harnesses through agent measurements. (★33, Python, created 2026-11-27)</description>
     </item>
     <item>
-      <title>liebridunin1973/meshmuse — ★836</title>
+      <title>liebridunin1973/meshmuse — ★1.4k</title>
       <link>https://github.com/liebridunin1973/meshmuse</link>
       <guid isPermaLink="true">https://github.com/liebridunin1973/meshmuse</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (★836, —, created 2026-12-07)</description>
+      <description>[LLM / GenAI] AI assistant and MCP bridge for Blender: chat with a local or cloud model that builds objects, materials and lights in your scene, and let external AI clients connect. (★1.4k, —, created 2026-12-07)</description>
     </item>
     <item>
-      <title>aporiafox/AI-Xue — ★757</title>
+      <title>aporiafox/AI-Xue — ★796</title>
       <link>https://github.com/aporiafox/AI-Xue</link>
       <guid isPermaLink="true">https://github.com/aporiafox/AI-Xue</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT. (★757, Typst, created 2026-12-04)</description>
+      <description>[LLM / GenAI] Foundations of AI (《AI学》/ AI-Xue) — Free-to-read high-school AI &amp; LLM math textbook (Typst + interactive labs). English Vol. 2 (71p, 20 bounds) + Chinese Vol. 1–2 (178p). Text CC BY-NC-SA 4.0; Typst themes &amp; scripts MIT. (★796, Typst, created 2026-12-04)</description>
     </item>
     <item>
-      <title>onuncapca1973/patchmind-free-api-for-blender — ★713</title>
-      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
-      <guid isPermaLink="true">https://github.com/onuncapca1973/patchmind-free-api-for-blender</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed. (★713, —, created 2026-12-07)</description>
-    </item>
-    <item>
-      <title>NVlabs/nanolize — ★619</title>
+      <title>NVlabs/nanolize — ★769</title>
       <link>https://github.com/NVlabs/nanolize</link>
       <guid isPermaLink="true">https://github.com/NVlabs/nanolize</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD (★619, Python, created 2026-12-04)</description>
+      <description>[LLM / GenAI] Nanolize any repository into a nano one. Half the code, and preserve all (selected) behaviors.     Discord: https://discord.com/invite/dfVuTAB4GD (★769, Python, created 2026-12-04)</description>
     </item>
     <item>
-      <title>LewisOrton/tailremote — ★432</title>
+      <title>onuncapca1973/patchmind-free-api-for-blender — ★714</title>
+      <link>https://github.com/onuncapca1973/patchmind-free-api-for-blender</link>
+      <guid isPermaLink="true">https://github.com/onuncapca1973/patchmind-free-api-for-blender</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Free AI for Blender that edits only what you select: draw a region, pick faces or click an object to retexture, restyle, sculpt or swap it. No API key needed. (★714, —, created 2026-12-07)</description>
+    </item>
+    <item>
+      <title>LewisOrton/tailremote — ★502</title>
       <link>https://github.com/LewisOrton/tailremote</link>
       <guid isPermaLink="true">https://github.com/LewisOrton/tailremote</guid>
       <category>Infrastructure</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale. (★432, C++, created 2026-12-02)</description>
+      <description>[Infrastructure] 0.4 MB native remote desktop (win+mac), ultra-low-latency, butter smooth, built on Tailscale. (★502, C++, created 2026-12-02)</description>
     </item>
     <item>
-      <title>Taocrypt/MicMask — ★342</title>
+      <title>Taocrypt/MicMask — ★451</title>
       <link>https://github.com/Taocrypt/MicMask</link>
       <guid isPermaLink="true">https://github.com/Taocrypt/MicMask</guid>
       <category>AI tooling</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android (★342, Kotlin, created 2026-11-19)</description>
+      <description>[AI tooling] 安卓端真正的原生实时 AI 变声：无需 Root、无需虚拟机，本地 RVC 推理，低延迟（约 300ms），开源免费 | Real-time on-device AI voice changer for Android (★451, Kotlin, created 2026-11-19)</description>
     </item>
     <item>
-      <title>d3xvn/pawn — ★337</title>
-      <link>https://github.com/d3xvn/pawn</link>
-      <guid isPermaLink="true">https://github.com/d3xvn/pawn</guid>
-      <category>AI tooling</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark (★337, Python, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>boracomet/go-anything — ★333</title>
-      <link>https://github.com/boracomet/go-anything</link>
-      <guid isPermaLink="true">https://github.com/boracomet/go-anything</guid>
-      <category>Dev tools</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (★333, Go, created 2026-12-02)</description>
-    </item>
-    <item>
-      <title>agnogad/ohmyrust — ★296</title>
+      <title>agnogad/ohmyrust — ★387</title>
       <link>https://github.com/agnogad/ohmyrust</link>
       <guid isPermaLink="true">https://github.com/agnogad/ohmyrust</guid>
       <category>Dev tools</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. (★296, Rust, created 2026-12-05)</description>
+      <description>[Dev tools] AI coding agent skill &amp; zero-dep CLI toolkit for Rust build caching, fast iteration, strict Clippy lints, GPU GUI (rune), and verified porting. (★387, Rust, created 2026-12-05)</description>
     </item>
     <item>
-      <title>veristack-ai/.github — ★240</title>
-      <link>https://github.com/veristack-ai/.github</link>
-      <guid isPermaLink="true">https://github.com/veristack-ai/.github</guid>
+      <title>boracomet/go-anything — ★381</title>
+      <link>https://github.com/boracomet/go-anything</link>
+      <guid isPermaLink="true">https://github.com/boracomet/go-anything</guid>
       <category>Dev tools</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack. (★240, —, created 2026-12-07)</description>
+      <description>[Dev tools] Rewrite your app in Go, piece by piece, checked against the original at every step. Works with TypeScript, JavaScript, Python, Rust, Ruby, Java, C, PHP, C#, Kotlin, PowerShell and Swift. (★381, Go, created 2026-12-02)</description>
     </item>
     <item>
-      <title>synvia-corp/Open-Higgsfield — ★220</title>
+      <title>d3xvn/pawn — ★355</title>
+      <link>https://github.com/d3xvn/pawn</link>
+      <guid isPermaLink="true">https://github.com/d3xvn/pawn</guid>
+      <category>AI tooling</category>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] A 0.94M-parameter chess transformer that plays without search: 74.6% on DeepMind's puzzle benchmark (★355, Python, created 2026-12-06)</description>
+    </item>
+    <item>
+      <title>synvia-corp/Open-Higgsfield — ★250</title>
       <link>https://github.com/synvia-corp/Open-Higgsfield</link>
       <guid isPermaLink="true">https://github.com/synvia-corp/Open-Higgsfield</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT. (★220, JavaScript, created 2026-12-04)</description>
+      <description>[LLM / GenAI] Free, open-source alternative to Higgsfield: AI image, video and audio studio with 240+ models (Seedance, Kling, Veo, FLUX, Wan, MiniMax), AI agent, Ads/Shorts studios, CLI + MCP. Self-host or run on your own GPU. MIT. (★250, JavaScript, created 2026-12-04)</description>
     </item>
     <item>
-      <title>Licoy/huncrow — ★195</title>
-      <link>https://github.com/Licoy/huncrow</link>
-      <guid isPermaLink="true">https://github.com/Licoy/huncrow</guid>
+      <title>veristack-ai/.github — ★219</title>
+      <link>https://github.com/veristack-ai/.github</link>
+      <guid isPermaLink="true">https://github.com/veristack-ai/.github</guid>
       <category>Dev tools</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] A fast, lightweight code editor rendered purely in native Go (no WebView) for macOS, Windows and Linux, with built-in LSP, Git graph, Markdown preview and terminal. | 基于纯 Go 原生渲染、无 WebView 的轻量极速跨平台代码编辑器，内置 LSP、Git 图谱、Markdown 预览与集成终端。 (★195, Go, created 2026-11-30)</description>
+      <description>[Dev tools] Public organization profile, developer documentation, community guidelines, and open-source resources for Veristack. (★219, —, created 2026-12-07)</description>
     </item>
     <item>
-      <title>keirioriawy1989/freelane — ★176</title>
+      <title>keirioriawy1989/freelane — ★177</title>
       <link>https://github.com/keirioriawy1989/freelane</link>
       <guid isPermaLink="true">https://github.com/keirioriawy1989/freelane</guid>
       <category>Dev tools</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command. (★176, —, created 2026-12-06)</description>
+      <description>[Dev tools] Free AI API for developers: 13 top models behind one OpenAI-compatible endpoint. Chat right in PowerShell or set up OpenCode with every model in one command. (★177, —, created 2026-12-06)</description>
     </item>
     <item>
       <title>op7418/guizang-magi2-skill — ★115</title>
@@ -248,44 +296,36 @@
       <description>[LLM / GenAI] Rules for agents (opencode edition) (★96, Shell, created 2026-11-20)</description>
     </item>
     <item>
-      <title>felipebossolani/roadmap-engenharia-ia — ★88</title>
+      <title>felipebossolani/roadmap-engenharia-ia — ★92</title>
       <link>https://github.com/felipebossolani/roadmap-engenharia-ia</link>
       <guid isPermaLink="true">https://github.com/felipebossolani/roadmap-engenharia-ia</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa (★88, HTML, created 2026-12-07)</description>
+      <description>[LLM / GenAI] Roadmap de Engenharia de IA em português, do backend à produção, com fontes para cada etapa (★92, HTML, created 2026-12-07)</description>
     </item>
     <item>
-      <title>hffjjfjfqcxkxjxj-glitch/laowang-pojia — ★58</title>
-      <link>https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia</link>
-      <guid isPermaLink="true">https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 老王破甲：整合市面主流 DSH 破甲方案做的整合增强版（gen/armor/purge/jailbreak 四层） (★58, JavaScript, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>shihaanhussain/odysseus — ★56</title>
+      <title>shihaanhussain/odysseus — ★65</title>
       <link>https://github.com/shihaanhussain/odysseus</link>
       <guid isPermaLink="true">https://github.com/shihaanhussain/odysseus</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill. (★56, JavaScript, created 2026-12-03)</description>
+      <description>[LLM / GenAI] 5,001 animation, motion and image styles with AI prompts, negative prompts and video plans. Free gallery and Claude skill. (★65, Python, created 2026-12-03)</description>
     </item>
     <item>
-      <title>Mikiyas-Meles-Assefa/opensourcebook — ★52</title>
-      <link>https://github.com/Mikiyas-Meles-Assefa/opensourcebook</link>
-      <guid isPermaLink="true">https://github.com/Mikiyas-Meles-Assefa/opensourcebook</guid>
+      <title>hffjjfjfqcxkxjxj-glitch/laowang-pojia — ★59</title>
+      <link>https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia</link>
+      <guid isPermaLink="true">https://github.com/hffjjfjfqcxkxjxj-glitch/laowang-pojia</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] The open-source NotebookLM alternative with explainer videos. Turns your PDFs, notes, slides and links into drawn videos, guides, audio, quizzes and cited answers, on the AI plan you already have. (★52, TypeScript, created 2026-11-24)</description>
+      <description>[LLM / GenAI] 老王破甲：整合市面主流 DSH 破甲方案做的整合增强版（gen/armor/purge/jailbreak 四层） (★59, JavaScript, created 2026-12-06)</description>
     </item>
     <item>
-      <title>ashveebee/streamforge — ★51</title>
+      <title>ashveebee/streamforge — ★54</title>
       <link>https://github.com/ashveebee/streamforge</link>
       <guid isPermaLink="true">https://github.com/ashveebee/streamforge</guid>
       <category>Infrastructure</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted control centre for Jellyfin and the *arr stack: live streams, health, downloads (qBittorrent, SABnzbd, Transmission, NZBGet), Sonarr, Radarr, Lidarr, Readarr, Bazarr, Prowlarr and Seerr requests in one dashboard. Global search, automation rules, alerts, SSO and 2FA. (★51, TypeScript, created 2026-11-23)</description>
+      <description>[Infrastructure] Self-hosted control centre for Jellyfin and the *arr stack: live streams, health, downloads (qBittorrent, SABnzbd, Transmission, NZBGet), Sonarr, Radarr, Lidarr, Readarr, Bazarr, Prowlarr and Seerr requests in one dashboard. Global search, automation rules, alerts, SSO and 2FA. (★54, TypeScript, created 2026-11-23)</description>
     </item>
     <item>
       <title>sirlifehacker/open-story — ★48</title>
@@ -296,20 +336,12 @@
       <description>[LLM / GenAI] A film set in a browser tab: block a shot from above, step in, look through the lens, copy the prompt. (★48, Python, created 2026-12-02)</description>
     </item>
     <item>
-      <title>svetlovtech/capsa — ★46</title>
-      <link>https://github.com/svetlovtech/capsa</link>
-      <guid isPermaLink="true">https://github.com/svetlovtech/capsa</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Memory and knowledge base for AI agents: OKF markdown bundles on one HelixDB server, served over MCP. Search by meaning and by words with no LLM in the loop — the agent decides what becomes knowledge. Self-hosted: one binary, one server. Apache-2.0. (★46, Go, created 2026-12-02)</description>
-    </item>
-    <item>
-      <title>wquguru/cine-director — ★43</title>
+      <title>wquguru/cine-director — ★47</title>
       <link>https://github.com/wquguru/cine-director</link>
       <guid isPermaLink="true">https://github.com/wquguru/cine-director</guid>
       <category>LLM / GenAI</category>
       <pubDate>Tue, 08 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 顶级视频创意工作者的SKILL（蒸馏版） (★43, —, created 2026-12-03)</description>
+      <description>[LLM / GenAI] 顶级视频创意工作者的SKILL（蒸馏版） (★47, —, created 2026-12-03)</description>
     </item>
     <item>
       <title>Caistro-Labs/poros — ★31</title>
@@ -320,12 +352,12 @@
       <description>[AI tooling] Poros is a streaming LoRA fine-tuning engine for models larger than GPU or unified memory. (★31, Python, created 2026-11-24)</description>
     </item>
     <item>
-      <title>HKUDS/Game-Anything — ★3.9k</title>
+      <title>HKUDS/Game-Anything — ★5.5k</title>
       <link>https://github.com/HKUDS/Game-Anything</link>
       <guid isPermaLink="true">https://github.com/HKUDS/Game-Anything</guid>
       <category>LLM / GenAI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Game-Anything: Play Games. Learn Anything (★3.9k, JavaScript, created 2026-12-06)</description>
+      <description>[LLM / GenAI] Game-Anything: Play Games. Learn Anything (★5.5k, JavaScript, created 2026-12-06)</description>
     </item>
     <item>
       <title>mrnote-ai/MRNote — ★1.2k</title>
@@ -336,28 +368,28 @@
       <description>[AI tooling] There can be more than Notion, Miro and Microsoft Office. MRNote is a next-gen AI workspace that brings writing, drawing, planning and real Word, Excel, PowerPoint and PDF editing all together. Built on open-source editors, collaborative and ready to use. MRNote grew out of MR Office (5k+ stars on GitHub). (★1.2k, TypeScript, created 2026-12-02)</description>
     </item>
     <item>
-      <title>EL4CTEO/rust-blender-mcp — ★1.1k</title>
+      <title>EL4CTEO/rust-blender-mcp — ★1.2k</title>
       <link>https://github.com/EL4CTEO/rust-blender-mcp</link>
       <guid isPermaLink="true">https://github.com/EL4CTEO/rust-blender-mcp</guid>
       <category>LLM / GenAI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Blender MCP, in Rust. 20x faster tool calls. (★1.1k, Rust, created 2026-12-03)</description>
+      <description>[LLM / GenAI] Blender MCP, in Rust. 20x faster tool calls. (★1.2k, Rust, created 2026-12-03)</description>
     </item>
     <item>
-      <title>pihedy/laravel-cobol — ★265</title>
+      <title>pihedy/laravel-cobol — ★266</title>
       <link>https://github.com/pihedy/laravel-cobol</link>
       <guid isPermaLink="true">https://github.com/pihedy/laravel-cobol</guid>
       <category>AI tooling</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. (★265, COBOL, created 2026-12-02)</description>
+      <description>[AI tooling] The COBOL framework for ambitious mainframe applications. AI-first, 1959-ready. Ship confidently. Understand optionally. (★266, COBOL, created 2026-12-02)</description>
     </item>
     <item>
-      <title>7wdn/7paws — ★240</title>
+      <title>7wdn/7paws — ★241</title>
       <link>https://github.com/7wdn/7paws</link>
       <guid isPermaLink="true">https://github.com/7wdn/7paws</guid>
       <category>AI tooling</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。 (★240, Rust, created 2026-11-22)</description>
+      <description>[AI tooling] Windows 与 macOS 的 3D 桌面小猫桌宠：响应全局键鼠、敲键追光标、摸猫呼噜；支持照片取色或 AI（内置 MCP）定制专属猫咪，闲置后睡觉。 (★241, Rust, created 2026-11-22)</description>
     </item>
     <item>
       <title>maam00/fujikit — ★240</title>
@@ -368,20 +400,28 @@
       <description>[Dev tools] Unofficial, open-source Swift SDK, macOS CLI, and wire protocol spec for Fujifilm X-series cameras (USB C1-C7 slots, BLE backup, Wi-Fi import, in-camera RAW conversion). Not affiliated with FUJIFILM. (★240, Swift, created 2026-11-30)</description>
     </item>
     <item>
-      <title>PrivateInverter/ComfyUI — ★205</title>
+      <title>PrivateInverter/ComfyUI — ★199</title>
       <link>https://github.com/PrivateInverter/ComfyUI</link>
       <guid isPermaLink="true">https://github.com/PrivateInverter/ComfyUI</guid>
       <category>LLM / GenAI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible. (★205, —, created 2026-12-02)</description>
+      <description>[LLM / GenAI] Node-based GUI, API and backend for diffusion models. Build image, video and audio pipelines on a graph and run them 100% locally on Windows. Fast, modular, reproducible. (★199, —, created 2026-12-02)</description>
     </item>
     <item>
-      <title>AetherLabsAI/GameAnything — ★173</title>
+      <title>AetherLabsAI/GameAnything — ★182</title>
       <link>https://github.com/AetherLabsAI/GameAnything</link>
       <guid isPermaLink="true">https://github.com/AetherLabsAI/GameAnything</guid>
       <category>LLM / GenAI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat. (★173, Python, created 2026-11-23)</description>
+      <description>[LLM / GenAI] Turn anything your like (photos, videos, novels, films, memories) into worlds you can play in games you love. Coding agents (Claude Code, Codex, Gemini CLI, OpenCode…) build, playtest and refine the mod while you just chat. (★182, Python, created 2026-11-23)</description>
+    </item>
+    <item>
+      <title>Eas00000n/persona-loop — ★169</title>
+      <link>https://github.com/Eas00000n/persona-loop</link>
+      <guid isPermaLink="true">https://github.com/Eas00000n/persona-loop</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human. (★169, Python, created 2026-12-06)</description>
     </item>
     <item>
       <title>titisseptian-SS/omniroute-explorer — ★164</title>
@@ -400,20 +440,12 @@
       <description>[LLM / GenAI] Pro LLM API Hub: Structured Dataset of Large Language Model Interfaces (★162, HTML, created 2026-11-26)</description>
     </item>
     <item>
-      <title>Eas00000n/persona-loop — ★161</title>
-      <link>https://github.com/Eas00000n/persona-loop</link>
-      <guid isPermaLink="true">https://github.com/Eas00000n/persona-loop</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 把 AI 角色人设调到「像人在说话」的 skill：生成几百条样本 → agent 盲审 → 改人设 → 循环。Tune an AI character's persona until it sounds human. (★161, Python, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>Halley-Lab/Awesome-3D-Coding — ★137</title>
+      <title>Halley-Lab/Awesome-3D-Coding — ★145</title>
       <link>https://github.com/Halley-Lab/Awesome-3D-Coding</link>
       <guid isPermaLink="true">https://github.com/Halley-Lab/Awesome-3D-Coding</guid>
       <category>LLM / GenAI</category>
       <pubDate>Mon, 07 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] A curated collection of benchmarks, datasets, models, and agents for creating and editing 3D content through executable code. (★137, —, created 2026-11-20)</description>
+      <description>[LLM / GenAI] A curated collection of benchmarks, datasets, models, and agents for creating and editing 3D content through executable code. (★145, —, created 2026-11-20)</description>
     </item>
     <item>
       <title>yapengl490-cmd/order-policy-assistant — ★116</title>
@@ -432,36 +464,20 @@
       <description>[Infrastructure] Sonarr for audiobook series – a self-hosted companion for Audiobookshelf: track series, find missing volumes, search via Prowlarr, check and import downloads. With its own player and Android app (offline, read-along). (★45, Python, created 2026-11-24)</description>
     </item>
     <item>
-      <title>meka-im/google-trends-for-agent — ★429</title>
+      <title>meka-im/google-trends-for-agent — ★467</title>
       <link>https://github.com/meka-im/google-trends-for-agent</link>
       <guid isPermaLink="true">https://github.com/meka-im/google-trends-for-agent</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors (★429, TypeScript, created 2026-11-25)</description>
+      <description>[Dev tools] Open-source (MIT) pytrends alternative for AI agents, CLI &amp; MCP — calibrated daily search volume via 59 Google Ads anchors (★467, TypeScript, created 2026-11-25)</description>
     </item>
     <item>
-      <title>Oathbreaker-AI/oathburn — ★380</title>
-      <link>https://github.com/Oathbreaker-AI/oathburn</link>
-      <guid isPermaLink="true">https://github.com/Oathbreaker-AI/oathburn</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Make abliterated models: automatic abliteration and refusal removal for LLMs. A maintained fork of Heretic, by Oathbreaker. (★380, Python, created 2026-11-28)</description>
-    </item>
-    <item>
-      <title>wangbingnan136/agy-max — ★237</title>
+      <title>wangbingnan136/agy-max — ★238</title>
       <link>https://github.com/wangbingnan136/agy-max</link>
       <guid isPermaLink="true">https://github.com/wangbingnan136/agy-max</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Prism optics, context &amp; quota dashboard, multi-account &amp; no-TUN proxy | Antigravity 2.0 满血全能增强工作台 (★237, JavaScript, created 2026-11-24)</description>
-    </item>
-    <item>
-      <title>NinjaStation/phonebox-pro — ★224</title>
-      <link>https://github.com/NinjaStation/phonebox-pro</link>
-      <guid isPermaLink="true">https://github.com/NinjaStation/phonebox-pro</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Community fork of phonebox — turn an old Android phone into a desk panel and touch control deck for Windows, Linux and macOS, with extra widgets, plugin SDK and a portable Windows companion. (★224, —, created 2026-12-04)</description>
+      <description>[Dev tools] Antigravity Max (agy-max): All-in-one flagship workbench for Google Antigravity 2.0 - built-in agy-fast accelerator, Codex-style search/Git/goals workflow, Prism optics, context &amp; quota dashboard, multi-account &amp; no-TUN proxy | Antigravity 2.0 满血全能增强工作台 (★238, JavaScript, created 2026-11-24)</description>
     </item>
     <item>
       <title>Kemerd/Broadside-RT — ★220</title>
@@ -470,22 +486,6 @@
       <category>Dev tools</category>
       <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
       <description>[Dev tools] The best performing NVIDIA native Xbox Series builds with ray-tracing, ray-reconstruction, 32:9 ultrawide, Nvidia Reflex, HDR10, DLSS, frame generation up to 6x, a one-click launcher, and real crash reports. DLSS5 soon. (★220, Rust, created 2026-11-29)</description>
-    </item>
-    <item>
-      <title>EnesKeremAYDIN/SeniorMode — ★218</title>
-      <link>https://github.com/EnesKeremAYDIN/SeniorMode</link>
-      <guid isPermaLink="true">https://github.com/EnesKeremAYDIN/SeniorMode</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Real-world engineering knowledge for AI coding agents. (★218, JavaScript, created 2026-11-26)</description>
-    </item>
-    <item>
-      <title>TaoJinkai/Awesome-RSI4Science — ★169</title>
-      <link>https://github.com/TaoJinkai/Awesome-RSI4Science</link>
-      <guid isPermaLink="true">https://github.com/TaoJinkai/Awesome-RSI4Science</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 06 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Recursive self-improvement in AI for science: papers, benchmarks and a reading roadmap. (★169, TeX, created 2026-12-03)</description>
     </item>
   </channel>
 </rss>
