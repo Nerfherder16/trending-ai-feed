@@ -5,143 +5,215 @@
     <link>https://nerfherder16.github.io/trending-ai-feed/</link>
     <description>Recently-created, fast-rising GitHub repos across LLM/GenAI, AI tooling, dev tools, and infrastructure. Refreshed daily.</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 11:24:16 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 11:24:20 +0000</lastBuildDate>
     <ttl>720</ttl>
     <item>
-      <title>PycKamil/skyfall — ★3.1k</title>
+      <title>Idesouth/slate-digital-virtual-mix-rack — ★650</title>
+      <link>https://github.com/Idesouth/slate-digital-virtual-mix-rack</link>
+      <guid isPermaLink="true">https://github.com/Idesouth/slate-digital-virtual-mix-rack</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] For mixing engineers, Slate Digital Virtual Mix Rack is the Windows plugin that combines console emulations and processors into one modular channel strip. (★650, Rust, created 2026-12-13)</description>
+    </item>
+    <item>
+      <title>opendev50/devart-dbforge-studio-sql-server-7 — ★649</title>
+      <link>https://github.com/opendev50/devart-dbforge-studio-sql-server-7</link>
+      <guid isPermaLink="true">https://github.com/opendev50/devart-dbforge-studio-sql-server-7</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] For SQL Server database developers, Devart dbForge Studio for SQL Server is the Windows IDE that handles schema design, query building, and data editing in one place. (★649, Rust, created 2026-12-14)</description>
+    </item>
+    <item>
+      <title>Redbuildstone21/razorsql-10 — ★648</title>
+      <link>https://github.com/Redbuildstone21/razorsql-10</link>
+      <guid isPermaLink="true">https://github.com/Redbuildstone21/razorsql-10</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] RazorSQL is a database query and administration tool that lets developers browse, edit, and run SQL across dozens of database engines from one interface. (★648, Rust, created 2026-12-14)</description>
+    </item>
+    <item>
+      <title>paynekevin/dbeaver-ultimate-24 — ★645</title>
+      <link>https://github.com/paynekevin/dbeaver-ultimate-24</link>
+      <guid isPermaLink="true">https://github.com/paynekevin/dbeaver-ultimate-24</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] For database administrators and analysts, DBeaver Ultimate 24 is the Windows client that connects to any SQL database and manages schemas, queries, and data migrations. (★645, Rust, created 2026-12-14)</description>
+    </item>
+    <item>
+      <title>hungmukherjee/dhi-mike — ★644</title>
+      <link>https://github.com/hungmukherjee/dhi-mike</link>
+      <guid isPermaLink="true">https://github.com/hungmukherjee/dhi-mike</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] Dhi Mike is a background utility built by its solo developer for Windows users who want a lightweight always-on companion, with quick-access hotkeys and a simple settings panel for daily tasks. (★644, Rust, created 2026-12-13)</description>
+    </item>
+    <item>
+      <title>amy-online/segger-j-link — ★644</title>
+      <link>https://github.com/amy-online/segger-j-link</link>
+      <guid isPermaLink="true">https://github.com/amy-online/segger-j-link</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] For embedded firmware developers, Segger J Link is the debug probe that flashes and steps through code on ARM microcontrollers over USB and JTAG or SWD. (★644, Rust, created 2026-12-13)</description>
+    </item>
+    <item>
+      <title>FastGroup799/ti-code-composer-studio — ★644</title>
+      <link>https://github.com/FastGroup799/ti-code-composer-studio</link>
+      <guid isPermaLink="true">https://github.com/FastGroup799/ti-code-composer-studio</guid>
+      <category>Dev tools</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Dev tools] TI Code Composer Studio; embedded firmware IDE for Windows desktop; C/C++ compilation, real-time debugging and hardware trace analysis. Embedded systems engineers. (★644, Rust, created 2026-12-13)</description>
+    </item>
+    <item>
+      <title>ramonw18/llama-stack — ★462</title>
+      <link>https://github.com/ramonw18/llama-stack</link>
+      <guid isPermaLink="true">https://github.com/ramonw18/llama-stack</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Llama Stack is a unified API layer for running open model inference and agents. Includes provider abstraction, tool calling support and eval workflows, with Windows setup scripts. (★462, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>OksanaSolutions35/xinference — ★459</title>
+      <link>https://github.com/OksanaSolutions35/xinference</link>
+      <guid isPermaLink="true">https://github.com/OksanaSolutions35/xinference</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Xinference is a model inference platform that serves open language, image, and speech models behind one unified API. (★459, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>Cli-red/autogen — ★459</title>
+      <link>https://github.com/Cli-red/autogen</link>
+      <guid isPermaLink="true">https://github.com/Cli-red/autogen</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Autogen is a code generation tool for multi-agent LLM workflows on Windows. Supports agent conversation frameworks, customizable workflow graphs, and automated code execution. (★459, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>CacheTrueRain02/pinecone-cli — ★458</title>
+      <link>https://github.com/CacheTrueRain02/pinecone-cli</link>
+      <guid isPermaLink="true">https://github.com/CacheTrueRain02/pinecone-cli</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Pinecone Cli is a command line tool that lets you manage Pinecone vector database indexes and records from your terminal. (★458, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>harishdigital/lavague — ★458</title>
+      <link>https://github.com/harishdigital/lavague</link>
+      <guid isPermaLink="true">https://github.com/harishdigital/lavague</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Lavague is an open source framework that lets developers build web agents capable of navigating and completing tasks in a browser using natural language. (★458, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>Mehmet-team16/llm-cli-simonw — ★458</title>
+      <link>https://github.com/Mehmet-team16/llm-cli-simonw</link>
+      <guid isPermaLink="true">https://github.com/Mehmet-team16/llm-cli-simonw</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] For developers who script against LLM APIs, Llm Cli Simonw is the command line tool that sends prompts, streams replies, and prints token usage. (★458, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>ManishButler/lancedb — ★458</title>
+      <link>https://github.com/ManishButler/lancedb</link>
+      <guid isPermaLink="true">https://github.com/ManishButler/lancedb</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] Stores and queries embedded vectors with SQL-like filtering and columnar storage in LanceDB (★458, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>dongsheikh27/google-adk — ★451</title>
+      <link>https://github.com/dongsheikh27/google-adk</link>
+      <guid isPermaLink="true">https://github.com/dongsheikh27/google-adk</guid>
+      <category>Infrastructure</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Google Adk is Google's open agent development kit for building AI agents across Windows and cloud runtimes, with tool calling and multi-agent orchestration built in. (★451, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>alesha-pro/Tundra — ★231</title>
+      <link>https://github.com/alesha-pro/Tundra</link>
+      <guid isPermaLink="true">https://github.com/alesha-pro/Tundra</guid>
+      <category>AI tooling</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] Ampere-first LLM inference engine. (★231, C++, created 2026-12-26)</description>
+    </item>
+    <item>
+      <title>LearnPrompt/carl-design — ★171</title>
+      <link>https://github.com/LearnPrompt/carl-design</link>
+      <guid isPermaLink="true">https://github.com/LearnPrompt/carl-design</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] 面向视觉与影像创作者的 AI 设计、导演、声音与 3D 资产 Skill：配色判断、海报改稿、电影与动画导演编排、成片审查、视频重配音与情绪表演配音、3D 低模与骨骼绑定 | AI design, film-directing, audio &amp; 3D-asset skills: color logic, film &amp; animation direction, video review, video redubbing, voice acting, low-poly and rigging (★171, Python, created 2026-12-08)</description>
+    </item>
+    <item>
+      <title>s7i-labs/kvmate — ★38</title>
+      <link>https://github.com/s7i-labs/kvmate</link>
+      <guid isPermaLink="true">https://github.com/s7i-labs/kvmate</guid>
+      <category>Infrastructure</category>
+      <pubDate>Mon, 28 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] KVMate: a Mac app for the screen, keyboard and power of computers with Intel AMT (★38, Swift, created 2026-12-24)</description>
+    </item>
+    <item>
+      <title>PycKamil/skyfall — ★3.2k</title>
       <link>https://github.com/PycKamil/skyfall</link>
       <guid isPermaLink="true">https://github.com/PycKamil/skyfall</guid>
       <category>AI tooling</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. (★3.1k, Swift, created 2026-12-19)</description>
+      <description>[AI tooling] A local-first macOS computer-use agent powered by Gemma and Apple Core AI. It understands your screen and proposes actions without sending data to the cloud. (★3.2k, Swift, created 2026-12-19)</description>
     </item>
     <item>
-      <title>KrisWuli006/k-graph-saas — ★946</title>
-      <link>https://github.com/KrisWuli006/k-graph-saas</link>
-      <guid isPermaLink="true">https://github.com/KrisWuli006/k-graph-saas</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&amp;A with source citations. Includes an MCP server. (★946, Python, created 2026-12-10)</description>
-    </item>
-    <item>
-      <title>TargetZero1/paperbat — ★854</title>
+      <title>TargetZero1/paperbat — ★1.3k</title>
       <link>https://github.com/TargetZero1/paperbat</link>
       <guid isPermaLink="true">https://github.com/TargetZero1/paperbat</guid>
       <category>Dev tools</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server. (★854, Rust, created 2026-12-09)</description>
+      <description>[Dev tools] Free, offline PDF editor built in pure Rust. 6.3 MB desktop app (Tauri + Leptos WASM), 36-command CLI, and 23-tool sandboxed MCP server. (★1.3k, Rust, created 2026-12-09)</description>
     </item>
     <item>
-      <title>Piwqust/BoltTorrent — ★623</title>
+      <title>KrisWuli006/k-graph-saas — ★948</title>
+      <link>https://github.com/KrisWuli006/k-graph-saas</link>
+      <guid isPermaLink="true">https://github.com/KrisWuli006/k-graph-saas</guid>
+      <category>LLM / GenAI</category>
+      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[LLM / GenAI] GraphRAG 企业知识库与知识图谱｜从 PDF、Word 和网页抽取实体与关系，支持 RAG 问答、知识图谱可视化、跨文档溯源和 Docker 私有化部署。Self-hosted, multi-tenant knowledge graph SaaS. Combine Neo4j and Milvus for hybrid search and document Q&amp;A with source citations. Includes an MCP server. (★948, Python, created 2026-12-10)</description>
+    </item>
+    <item>
+      <title>Piwqust/BoltTorrent — ★645</title>
       <link>https://github.com/Piwqust/BoltTorrent</link>
       <guid isPermaLink="true">https://github.com/Piwqust/BoltTorrent</guid>
       <category>Infrastructure</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] A fast BitTorrent client for Windows, macOS and Linux, with a Docker image for home servers. It does what qBittorrent does, its Web API included. Rust engine, native GPU window. (★623, Rust, created 2026-12-16)</description>
+      <description>[Infrastructure] A fast BitTorrent client for Windows, macOS and Linux, with a Docker image for home servers. It does what qBittorrent does, its Web API included. Rust engine, native GPU window. (★645, Rust, created 2026-12-16)</description>
     </item>
     <item>
-      <title>bradleyn95/beckhoff-twincat — ★594</title>
-      <link>https://github.com/bradleyn95/beckhoff-twincat</link>
-      <guid isPermaLink="true">https://github.com/bradleyn95/beckhoff-twincat</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] For automation engineers deploying Beckhoff hardware, TwinCAT 3 is the Windows suite that programs PLCs, motion control, and I/O from a single IDE. (★594, Rust, created 2026-12-13)</description>
-    </item>
-    <item>
-      <title>Highdeeplab81/lazygit — ★593</title>
-      <link>https://github.com/Highdeeplab81/lazygit</link>
-      <guid isPermaLink="true">https://github.com/Highdeeplab81/lazygit</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] For terminal-based developers, Lazygit is the Go app that stages commits, resolves conflicts, and browses branches with keyboard shortcuts. (★593, Rust, created 2026-12-13)</description>
-    </item>
-    <item>
-      <title>Vargascharles87/jetbrains-fleet-1-30 — ★592</title>
-      <link>https://github.com/Vargascharles87/jetbrains-fleet-1-30</link>
-      <guid isPermaLink="true">https://github.com/Vargascharles87/jetbrains-fleet-1-30</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] For developers switching editors, JetBrains Fleet 1.30 is the lightweight IDE that opens projects instantly and adds language tooling as needed. (★592, Rust, created 2026-12-14)</description>
-    </item>
-    <item>
-      <title>MukeshHarris2/embarcadero-dbartisan-2024 — ★592</title>
-      <link>https://github.com/MukeshHarris2/embarcadero-dbartisan-2024</link>
-      <guid isPermaLink="true">https://github.com/MukeshHarris2/embarcadero-dbartisan-2024</guid>
-      <category>Dev tools</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Dbartisan 2024; database administration and development IDE for Windows desktop; schema browsing, SQL editing and cross-platform object management. DBAs and data engineers. (★592, Rust, created 2026-12-14)</description>
-    </item>
-    <item>
-      <title>nugroho-jose/mcp-hub — ★440</title>
-      <link>https://github.com/nugroho-jose/mcp-hub</link>
-      <guid isPermaLink="true">https://github.com/nugroho-jose/mcp-hub</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Mcp Hub is a local desktop app that connects AI clients to Model Context Protocol servers and manages their tools from one window. (★440, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>mergedataold/synapse-audio-dune-4 — ★440</title>
-      <link>https://github.com/mergedataold/synapse-audio-dune-4</link>
-      <guid isPermaLink="true">https://github.com/mergedataold/synapse-audio-dune-4</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Synthesizes wavetable and virtual analog tones with dual-layer oscillators and modulation matrices in the Windows synthesizer Synapse Audio Dune 4. (★440, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>masonzhou848/agno-agents — ★439</title>
-      <link>https://github.com/masonzhou848/agno-agents</link>
-      <guid isPermaLink="true">https://github.com/masonzhou848/agno-agents</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Agno Agents is a multi-agent framework for building and running AI agent teams. Includes agent orchestration, tool and memory management, and a Windows-ready developer CLI. (★439, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>Jtarasov78/baml-boundary — ★439</title>
-      <link>https://github.com/Jtarasov78/baml-boundary</link>
-      <guid isPermaLink="true">https://github.com/Jtarasov78/baml-boundary</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Baml Boundary; digital rights and policy boundary tool for the Windows desktop; license boundary mapping, entitlement checks and audit reporting. Compliance and platform teams. (★439, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>GreenCoreFast/gpt-researcher — ★439</title>
-      <link>https://github.com/GreenCoreFast/gpt-researcher</link>
-      <guid isPermaLink="true">https://github.com/GreenCoreFast/gpt-researcher</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Gpt Researcher is an AI research tool that runs multi-step web searches and compiles findings into a cited report. (★439, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>Nairgalih2000/langfuse — ★436</title>
+      <title>Nairgalih2000/langfuse — ★450</title>
       <link>https://github.com/Nairgalih2000/langfuse</link>
       <guid isPermaLink="true">https://github.com/Nairgalih2000/langfuse</guid>
       <category>Infrastructure</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK. (★436, Rust, created 2026-12-22)</description>
+      <description>[Infrastructure] Langfuse gives engineering teams an open source LLM observability platform for tracing prompts and evaluating model output, with self-hosted and cloud deployments plus a Windows SDK. (★450, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>lukaizj/prompt-gallery — ★232</title>
+      <title>lukaizj/prompt-gallery — ★279</title>
       <link>https://github.com/lukaizj/prompt-gallery</link>
       <guid isPermaLink="true">https://github.com/lukaizj/prompt-gallery</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Prompt Gallery · 27,035 条 AI 图片与提示词合集，14 大类 100 小类（数据 / 提示词 / 缩略图 / 静态画廊）· 持续更新 (★232, JavaScript, created 2026-12-24)</description>
+      <description>[LLM / GenAI] Prompt Gallery · 27,035 条 AI 图片与提示词合集，14 大类 100 小类（数据 / 提示词 / 缩略图 / 静态画廊）· 持续更新 (★279, JavaScript, created 2026-12-24)</description>
     </item>
     <item>
-      <title>imagine-art/cli — ★87</title>
+      <title>imagine-art/cli — ★92</title>
       <link>https://github.com/imagine-art/cli</link>
       <guid isPermaLink="true">https://github.com/imagine-art/cli</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex. (★87, Shell, created 2026-12-07)</description>
+      <description>[LLM / GenAI] Official ImagineArt CLI: AI image, video and music generation from your terminal, plus one-command MCP setup for Claude Code, Cursor and Codex. (★92, Shell, created 2026-12-07)</description>
     </item>
     <item>
-      <title>mandopatriot/HolyWhisper — ★54</title>
+      <title>mandopatriot/HolyWhisper — ★53</title>
       <link>https://github.com/mandopatriot/HolyWhisper</link>
       <guid isPermaLink="true">https://github.com/mandopatriot/HolyWhisper</guid>
       <category>Infrastructure</category>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Self-hosted Whisper subtitle server for Bazarr and HolyArrs (through the Whisper Subtitles plugin): CPU, Intel GPU and NVIDIA GPU. Built on ventura8/Whisper-Pro-ASR. (★54, Python, created 2026-12-17)</description>
+      <description>[Infrastructure] Self-hosted Whisper subtitle server for Bazarr and HolyArrs (through the Whisper Subtitles plugin): CPU, Intel GPU and NVIDIA GPU. Built on ventura8/Whisper-Pro-ASR. (★53, Python, created 2026-12-17)</description>
     </item>
     <item>
       <title>CoderCouple/fulloop-ai-agent — ★43</title>
@@ -152,116 +224,92 @@
       <description>[LLM / GenAI] AI interview practice with agentic AI interviewers — coding, system design and resume/JD rounds, live coaching and scorecards. FastAPI + React. (★43, TypeScript, created 2026-12-08)</description>
     </item>
     <item>
-      <title>pingdotgg/t3os — ★1.5k</title>
+      <title>pingdotgg/t3os — ★1.7k</title>
       <link>https://github.com/pingdotgg/t3os</link>
       <guid isPermaLink="true">https://github.com/pingdotgg/t3os</guid>
       <category>Infrastructure</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] An OS for your agents. Pretty sloppy. Early alpha. Be careful. (★1.5k, Python, created 2026-12-21)</description>
+      <description>[Infrastructure] An OS for your agents. Pretty sloppy. Early alpha. Be careful. (★1.7k, Python, created 2026-12-21)</description>
     </item>
     <item>
-      <title>clipy-recorder/claude-watch-video — ★984</title>
-      <link>https://github.com/clipy-recorder/claude-watch-video</link>
-      <guid isPermaLink="true">https://github.com/clipy-recorder/claude-watch-video</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Let Claude watch YouTube videos: /watch a YouTube video, Loom link or MP4 in Claude Code, Codex or Cursor and get answers with timestamps. Open source, no account. (★984, PowerShell, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>krishnaghosh502/refact-ai — ★441</title>
-      <link>https://github.com/krishnaghosh502/refact-ai</link>
-      <guid isPermaLink="true">https://github.com/krishnaghosh502/refact-ai</guid>
-      <category>LLM / GenAI</category>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Refract AI is an AI coding assistant that reviews and refactors code across your repositories. Supports automated pull request review, multi-file refactoring, and inline code suggestions in editors on Windows. (★441, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>rawilliams486/langfuse-evals — ★435</title>
+      <title>rawilliams486/langfuse-evals — ★452</title>
       <link>https://github.com/rawilliams486/langfuse-evals</link>
       <guid isPermaLink="true">https://github.com/rawilliams486/langfuse-evals</guid>
       <category>Infrastructure</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals. (★435, Rust, created 2026-12-22)</description>
+      <description>[Infrastructure] Runs LLM evaluations, scores and experiment comparisons across prompts and datasets with Langfuse Evals. (★452, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>khang99kl/antigravity-pojia — ★223</title>
+      <title>khang99kl/antigravity-pojia — ★293</title>
       <link>https://github.com/khang99kl/antigravity-pojia</link>
       <guid isPermaLink="true">https://github.com/khang99kl/antigravity-pojia</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。 (★223, Python, created 2026-12-23)</description>
+      <description>[LLM / GenAI] Antigravity破甲：Antigravity 破甲提示词预设（system prompt / rules / hooks）、反重力规则技能包与生命周期钩子，一键启用 / 一键还原，兼容 Antigravity 2.4x。 (★293, Python, created 2026-12-23)</description>
     </item>
     <item>
-      <title>Heman10x-NGU/llama.blood — ★186</title>
+      <title>Heman10x-NGU/llama.blood — ★250</title>
       <link>https://github.com/Heman10x-NGU/llama.blood</link>
       <guid isPermaLink="true">https://github.com/Heman10x-NGU/llama.blood</guid>
       <category>AI tooling</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs (★186, Python, created 2026-12-25)</description>
+      <description>[AI tooling] llama.cpp, rebuilt in Blood — Apple Metal &amp; NVIDIA CUDA, up to 3.92x faster shared-prefix agents, 685 KB zero-network CLI, OpenAI &amp; Anthropic APIs (★250, Python, created 2026-12-25)</description>
     </item>
     <item>
-      <title>anycua/kalino — ★158</title>
+      <title>anycua/kalino — ★214</title>
       <link>https://github.com/anycua/kalino</link>
       <guid isPermaLink="true">https://github.com/anycua/kalino</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] 🔥🔥 The open-source Skydive: talk to your computer and it acts in 1.5 s. A full-duplex voice agent for macOS and Linux, with ChatGPT, Claude, DeepSeek or a self-hosted Qwen4. (★158, Rust, created 2026-12-21)</description>
+      <description>[LLM / GenAI] The open-source Skydive: talk to your computer and it clicks, types and opens things. A full-duplex voice agent for macOS, Windows and Linux, with ChatGPT, Claude, DeepSeek or a self-hosted Qwen4. (★214, Rust, created 2026-12-21)</description>
     </item>
     <item>
-      <title>Wilson1030/riglock — ★129</title>
-      <link>https://github.com/Wilson1030/riglock</link>
-      <guid isPermaLink="true">https://github.com/Wilson1030/riglock</guid>
-      <category>Dev tools</category>
-      <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Local-first multi-model orchestration, cold-start anti-self-approval, and 0-token Git guardrails for coding agents. (★129, Python, created 2026-12-06)</description>
-    </item>
-    <item>
-      <title>sequester0/kestrel — ★83</title>
+      <title>sequester0/kestrel — ★89</title>
       <link>https://github.com/sequester0/kestrel</link>
       <guid isPermaLink="true">https://github.com/sequester0/kestrel</guid>
       <category>Infrastructure</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Native Rust + GPUI desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins. (★83, Rust, created 2026-12-23)</description>
+      <description>[Infrastructure] Native Rust + GPUI desktop client for PostgreSQL, SQL Server, MongoDB, Redis, RabbitMQ, Kubernetes, MinIO, and Jenkins. (★89, Rust, created 2026-12-23)</description>
     </item>
     <item>
-      <title>yanstd888/awesome-free-ai — ★81</title>
+      <title>yanstd888/awesome-free-ai — ★84</title>
       <link>https://github.com/yanstd888/awesome-free-ai</link>
       <guid isPermaLink="true">https://github.com/yanstd888/awesome-free-ai</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API. (★81, JavaScript, created 2026-12-16)</description>
+      <description>[LLM / GenAI] Every free AI in one place: free LLM APIs, chat apps, coding agents, image, video and audio generators, free GPUs and credits. Each entry shows the limits, the catch and its source. Checked daily. JSON API. (★84, JavaScript, created 2026-12-16)</description>
     </item>
     <item>
-      <title>muzhi-xie/penro-loop — ★44</title>
+      <title>muzhi-xie/penro-loop — ★47</title>
       <link>https://github.com/muzhi-xie/penro-loop</link>
       <guid isPermaLink="true">https://github.com/muzhi-xie/penro-loop</guid>
       <category>LLM / GenAI</category>
       <pubDate>Sat, 26 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Penro Loop: The Endless Ascent Inside a Finite Context Window — cache-economic context self-management for LLM agents (★44, TypeScript, created 2026-12-13)</description>
+      <description>[LLM / GenAI] Penro Loop: The Endless Ascent Inside a Finite Context Window — cache-economic context self-management for LLM agents (★47, TypeScript, created 2026-12-13)</description>
     </item>
     <item>
-      <title>bubugx/lumo — ★822</title>
+      <title>bubugx/lumo — ★877</title>
       <link>https://github.com/bubugx/lumo</link>
       <guid isPermaLink="true">https://github.com/bubugx/lumo</guid>
       <category>Dev tools</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署 (★822, TypeScript, created 2026-12-08)</description>
+      <description>[Dev tools] Lumo · 本地优先的 AI 工作台，支持 Agent 协作、插件扩展与私有部署 (★877, TypeScript, created 2026-12-08)</description>
     </item>
     <item>
-      <title>bharinosha/espectre — ★734</title>
+      <title>bharinosha/espectre — ★733</title>
       <link>https://github.com/bharinosha/espectre</link>
       <guid isPermaLink="true">https://github.com/bharinosha/espectre</guid>
       <category>AI tooling</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] espectre — adapted from a trending project (★734, Python, created 2026-12-13)</description>
+      <description>[AI tooling] espectre — adapted from a trending project (★733, Python, created 2026-12-13)</description>
     </item>
     <item>
-      <title>joranemla/reverse-api-engineer — ★688</title>
+      <title>joranemla/reverse-api-engineer — ★689</title>
       <link>https://github.com/joranemla/reverse-api-engineer</link>
       <guid isPermaLink="true">https://github.com/joranemla/reverse-api-engineer</guid>
       <category>AI tooling</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] reverse-api-engineer — adapted from a trending project (★688, Python, created 2026-12-14)</description>
+      <description>[AI tooling] reverse-api-engineer — adapted from a trending project (★689, Python, created 2026-12-14)</description>
     </item>
     <item>
       <title>bharinosha/gnm — ★570</title>
@@ -272,36 +320,28 @@
       <description>[AI tooling] gnm — adapted from a trending project (★570, Python, created 2026-12-15)</description>
     </item>
     <item>
-      <title>binkljinokef/strix — ★558</title>
-      <link>https://github.com/binkljinokef/strix</link>
-      <guid isPermaLink="true">https://github.com/binkljinokef/strix</guid>
-      <category>AI tooling</category>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] strix — adapted from a trending project (★558, Python, created 2026-12-18)</description>
-    </item>
-    <item>
-      <title>OldDat4Bird05/langsmith — ★436</title>
+      <title>OldDat4Bird05/langsmith — ★459</title>
       <link>https://github.com/OldDat4Bird05/langsmith</link>
       <guid isPermaLink="true">https://github.com/OldDat4Bird05/langsmith</guid>
-      <category>Infrastructure</category>
+      <category>LLM / GenAI</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith. (★436, Rust, created 2026-12-22)</description>
+      <description>[LLM / GenAI] Traces LLM calls and evaluates agent runs with datasets and feedback collection in Langsmith. (★459, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>boracomet/gocker — ★252</title>
-      <link>https://github.com/boracomet/gocker</link>
-      <guid isPermaLink="true">https://github.com/boracomet/gocker</guid>
-      <category>Infrastructure</category>
-      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. (★252, Go, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>athuld/GoAndBypassCloudflare — ★134</title>
+      <title>athuld/GoAndBypassCloudflare — ★269</title>
       <link>https://github.com/athuld/GoAndBypassCloudflare</link>
       <guid isPermaLink="true">https://github.com/athuld/GoAndBypassCloudflare</guid>
       <category>Infrastructure</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] A Cloudflare bypass service written in go. (★134, Go, created 2026-12-18)</description>
+      <description>[Infrastructure] A Cloudflare bypass service written in go. (★269, Go, created 2026-12-18)</description>
+    </item>
+    <item>
+      <title>boracomet/gocker — ★264</title>
+      <link>https://github.com/boracomet/gocker</link>
+      <guid isPermaLink="true">https://github.com/boracomet/gocker</guid>
+      <category>Infrastructure</category>
+      <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] Put your apps online from a web panel anyone can understand. One small Go binary for Linux, macOS, Windows and FreeBSD. (★264, Go, created 2026-12-22)</description>
     </item>
     <item>
       <title>doomcliffsunkist54/krita-ai-diffusion-plugin — ★96</title>
@@ -312,12 +352,12 @@
       <description>[LLM / GenAI] Krita AI Diffusion Plugin integrates generative AI image models directly into the Krita digital painting workspace for live canvas sketching, inpainting, outpainting, and upscaling. Digital artists and illustrators use it to generate reference layers, refine brushwork with ControlNet guidance, and run local or cloud diffusion backends seamlessly. (★96, Rust, created 2026-12-23)</description>
     </item>
     <item>
-      <title>Lnnnnnnl/swarm-l — ★50</title>
+      <title>Lnnnnnnl/swarm-l — ★55</title>
       <link>https://github.com/Lnnnnnnl/swarm-l</link>
       <guid isPermaLink="true">https://github.com/Lnnnnnnl/swarm-l</guid>
       <category>LLM / GenAI</category>
       <pubDate>Fri, 25 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] Long-horizon multi-agent orchestration plugin for Google Antigravity Swarm — Gemini 4 Neon (XHigh) worker lock, frozen milestones &amp; 3-file cross-window handoffs. (★50, Python, created 2026-12-09)</description>
+      <description>[LLM / GenAI] Long-horizon multi-agent orchestration plugin for Google Antigravity Swarm — Gemini 4 Neon (XHigh) worker lock, frozen milestones &amp; 3-file cross-window handoffs. (★55, Python, created 2026-12-09)</description>
     </item>
     <item>
       <title>khang99kl/ai-pentest — ★1.2k</title>
@@ -325,167 +365,127 @@
       <guid isPermaLink="true">https://github.com/khang99kl/ai-pentest</guid>
       <category>Dev tools</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 (★1.2k, Python, created 2026-12-22)</description>
+      <description>[Dev tools] ai渗透：AI渗透 是面向授权资产的 Web 安全评估工具包（ShopSec Editable Edition）：被动检查、SPA/JS AST 端点枚举、参数 fuzzing、OpenAPI 测试、验证重放，并导出 HTML/JSON/DOCX/SARIF/PDF 报告。 相关：AI渗透测试, AI渗透工具。 (★1.2k, Python, created 2026-12-22)</description>
     </item>
     <item>
-      <title>thom-heinrich/piratecontextprotocol — ★1.1k</title>
+      <title>thom-heinrich/piratecontextprotocol — ★1.2k</title>
       <link>https://github.com/thom-heinrich/piratecontextprotocol</link>
       <guid isPermaLink="true">https://github.com/thom-heinrich/piratecontextprotocol</guid>
       <category>LLM / GenAI</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. (★1.1k, Python, created 2026-12-20)</description>
+      <description>[LLM / GenAI] A link is all you need to connect your LLM to anything you control. That's the premise behind PCP (Pirate Context Protocol). No plugin, SDK, or vendor approval. PCP writes over GET (we know it's evil) because opening a link is the one thing almost every AI agent can do. Created by Thom Heinrich. (★1.2k, Python, created 2026-12-20)</description>
     </item>
     <item>
-      <title>imetn/homelab-os — ★904</title>
+      <title>imetn/homelab-os — ★1.1k</title>
       <link>https://github.com/imetn/homelab-os</link>
       <guid isPermaLink="true">https://github.com/imetn/homelab-os</guid>
       <category>Infrastructure</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways (★904, Go, created 2026-12-23)</description>
+      <description>[Infrastructure] OpenWrt 家用网关控制台 / A self-hosted console for OpenWrt home gateways (★1.1k, Go, created 2026-12-23)</description>
     </item>
     <item>
-      <title>erfanzar/inferrax — ★881</title>
+      <title>erfanzar/inferrax — ★1k</title>
       <link>https://github.com/erfanzar/inferrax</link>
       <guid isPermaLink="true">https://github.com/erfanzar/inferrax</guid>
-      <category>AI tooling</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM (★881, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>zeeekh35k/deepseek-pojia — ★690</title>
-      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
-      <guid isPermaLink="true">https://github.com/zeeekh35k/deepseek-pojia</guid>
-      <category>AI tooling</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 (★690, Python, created 2026-12-23)</description>
-    </item>
-    <item>
-      <title>Querycomm1tdeploy/weave-wandb — ★440</title>
-      <link>https://github.com/Querycomm1tdeploy/weave-wandb</link>
-      <guid isPermaLink="true">https://github.com/Querycomm1tdeploy/weave-wandb</guid>
       <category>LLM / GenAI</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[LLM / GenAI] For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard. (★440, Rust, created 2026-12-22)</description>
+      <description>[LLM / GenAI] Independent Rust + Metal 4.1 LLM inference and serving engine for Apple Silicon — runs 95B MoE models in ~23 GiB RAM (★1k, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>julia-cox/openllmetry — ★440</title>
-      <link>https://github.com/julia-cox/openllmetry</link>
-      <guid isPermaLink="true">https://github.com/julia-cox/openllmetry</guid>
-      <category>Infrastructure</category>
+      <title>zeeekh35k/deepseek-pojia — ★938</title>
+      <link>https://github.com/zeeekh35k/deepseek-pojia</link>
+      <guid isPermaLink="true">https://github.com/zeeekh35k/deepseek-pojia</guid>
+      <category>LLM / GenAI</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Captures OpenTelemetry traces, metrics and logs from LLM applications and exports them to observability backends with Openllmetry. (★440, Rust, created 2026-12-22)</description>
+      <description>[LLM / GenAI] deepseek破甲：DeepSeek 破甲提示词 / 预设 / 规则，首轮 Low 手选 Max、多轮重锚、冷启动预热 + 宿主清场，v4.2.0，自测 100% 通过。 (★938, Python, created 2026-12-23)</description>
     </item>
     <item>
-      <title>Kuznetsovmegan/air-music-tech-vacuum-pro — ★439</title>
-      <link>https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro</link>
-      <guid isPermaLink="true">https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro</guid>
-      <category>AI tooling</category>
+      <title>hawerjamon/gpt-pojia — ★584</title>
+      <link>https://github.com/hawerjamon/gpt-pojia</link>
+      <guid isPermaLink="true">https://github.com/hawerjamon/gpt-pojia</guid>
+      <category>LLM / GenAI</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs. Includes dual tube oscillators, analog-style filtering and built-in chorus, delay and reverb effects. (★439, Rust, created 2026-12-22)</description>
+      <description>[LLM / GenAI] GPT破甲：GPT 系破甲提示词包（多版本）、测试包 + 回归集、一键部署 / 回滚，v4.2.0，自测 100% 通过，实时最新版 + 内测版（免费）。 (★584, Python, created 2026-12-23)</description>
     </item>
     <item>
-      <title>ChaoTeam861/bentoml — ★438</title>
+      <title>ChaoTeam861/bentoml — ★461</title>
       <link>https://github.com/ChaoTeam861/bentoml</link>
       <guid isPermaLink="true">https://github.com/ChaoTeam861/bentoml</guid>
       <category>AI tooling</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] BentoML; model serving and deployment framework for Python; containerized inference APIs, adaptive batching and multi-model serving. ML platform and backend teams. (★438, Rust, created 2026-12-22)</description>
+      <description>[AI tooling] BentoML; model serving and deployment framework for Python; containerized inference APIs, adaptive batching and multi-model serving. ML platform and backend teams. (★461, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>Gloriagroup/prometheus-prompts — ★438</title>
-      <link>https://github.com/Gloriagroup/prometheus-prompts</link>
-      <guid isPermaLink="true">https://github.com/Gloriagroup/prometheus-prompts</guid>
-      <category>Infrastructure</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Prometheus Prompts; structured prompt library for AI workflows; versioned templates, variable substitution and reusable chains. Developers and prompt engineers. (★438, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>kernelbit35/ludwig-ai — ★437</title>
-      <link>https://github.com/kernelbit35/ludwig-ai</link>
-      <guid isPermaLink="true">https://github.com/kernelbit35/ludwig-ai</guid>
-      <category>AI tooling</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Trains and deploys custom ML models from tabular and text data with declarative config files in Ludwig AI. (★437, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>ChaoKapoor750/giskard-ai — ★436</title>
-      <link>https://github.com/ChaoKapoor750/giskard-ai</link>
-      <guid isPermaLink="true">https://github.com/ChaoKapoor750/giskard-ai</guid>
-      <category>AI tooling</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Giskard AI is a testing platform that scans machine learning models for bias, performance issues and security vulnerabilities before deployment. (★436, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>marina-kaya2000/litserve — ★436</title>
+      <title>marina-kaya2000/litserve — ★457</title>
       <link>https://github.com/marina-kaya2000/litserve</link>
       <guid isPermaLink="true">https://github.com/marina-kaya2000/litserve</guid>
       <category>AI tooling</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint. (★436, Rust, created 2026-12-22)</description>
+      <description>[AI tooling] LitServe is a Python serving engine that wraps ML models in FastAPI and handles batching, streaming, and GPU workers behind one endpoint. (★457, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>ramosrajiv9/deepspeed — ★436</title>
-      <link>https://github.com/ramosrajiv9/deepspeed</link>
-      <guid isPermaLink="true">https://github.com/ramosrajiv9/deepspeed</guid>
-      <category>AI tooling</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] DeepSpeed is a deep learning optimization library that enables training very large models across distributed GPU clusters at scale. (★436, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>KulkarniGopal406/blackbox-ai — ★436</title>
+      <title>KulkarniGopal406/blackbox-ai — ★457</title>
       <link>https://github.com/KulkarniGopal406/blackbox-ai</link>
       <guid isPermaLink="true">https://github.com/KulkarniGopal406/blackbox-ai</guid>
       <category>Infrastructure</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Blackbox AI is built for developers who need code search and generation across large repositories, available on Windows with multi-file editing and a terminal-aware agent. (★436, Rust, created 2026-12-22)</description>
+      <description>[Infrastructure] Blackbox AI is built for developers who need code search and generation across large repositories, available on Windows with multi-file editing and a terminal-aware agent. (★457, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>Kimberly-iyer/traceloop — ★436</title>
-      <link>https://github.com/Kimberly-iyer/traceloop</link>
-      <guid isPermaLink="true">https://github.com/Kimberly-iyer/traceloop</guid>
-      <category>Infrastructure</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] For LLM app developers, Traceloop is the observability platform that traces prompts, tokens, and latency across model calls to debug agents in production. (★436, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>Marthasoft11/promptlayer — ★436</title>
-      <link>https://github.com/Marthasoft11/promptlayer</link>
-      <guid isPermaLink="true">https://github.com/Marthasoft11/promptlayer</guid>
-      <category>Infrastructure</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Promptlayer is a prompt management platform that lets developers version, test, and monitor LLM prompts in production. (★436, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>chauh332/mlflow-tracing — ★435</title>
-      <link>https://github.com/chauh332/mlflow-tracing</link>
-      <guid isPermaLink="true">https://github.com/chauh332/mlflow-tracing</guid>
-      <category>Infrastructure</category>
-      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Infrastructure] Mlflow Tracing is an observability library that records the steps and inputs of LLM and agent applications so developers can inspect and debug each run. (★435, Rust, created 2026-12-22)</description>
-    </item>
-    <item>
-      <title>krivera44/portkey-ai — ★434</title>
+      <title>krivera44/portkey-ai — ★455</title>
       <link>https://github.com/krivera44/portkey-ai</link>
       <guid isPermaLink="true">https://github.com/krivera44/portkey-ai</guid>
       <category>AI tooling</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[AI tooling] Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends. (★434, Rust, created 2026-12-22)</description>
+      <description>[AI tooling] Portkey AI provides an open-source gateway for developers routing LLM requests across providers, with fallbacks and caching built in. Runs on Windows and Linux for multi-model app backends. (★455, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>HamiltonBongani35/qodo-gen — ★434</title>
-      <link>https://github.com/HamiltonBongani35/qodo-gen</link>
-      <guid isPermaLink="true">https://github.com/HamiltonBongani35/qodo-gen</guid>
-      <category>Dev tools</category>
+      <title>ChaoKapoor750/giskard-ai — ★454</title>
+      <link>https://github.com/ChaoKapoor750/giskard-ai</link>
+      <guid isPermaLink="true">https://github.com/ChaoKapoor750/giskard-ai</guid>
+      <category>AI tooling</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] For software teams using AI coding assistants, Qodo Gen is the IDE extension that generates tests and reviews pull requests against your codebase. (★434, Rust, created 2026-12-22)</description>
+      <description>[AI tooling] Giskard AI is a testing platform that scans machine learning models for bias, performance issues and security vulnerabilities before deployment. (★454, Rust, created 2026-12-22)</description>
     </item>
     <item>
-      <title>reyes973/qodo-cover — ★434</title>
-      <link>https://github.com/reyes973/qodo-cover</link>
-      <guid isPermaLink="true">https://github.com/reyes973/qodo-cover</guid>
-      <category>Dev tools</category>
+      <title>Kuznetsovmegan/air-music-tech-vacuum-pro — ★454</title>
+      <link>https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro</link>
+      <guid isPermaLink="true">https://github.com/Kuznetsovmegan/air-music-tech-vacuum-pro</guid>
+      <category>AI tooling</category>
       <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
-      <description>[Dev tools] Qodo Cover is a tool that generates unit tests for your code and verifies that they increase coverage. (★434, Rust, created 2026-12-22)</description>
+      <description>[AI tooling] Air Music Tech Vacuum Pro is a vacuum tube synthesizer plugin for Windows DAWs. Includes dual tube oscillators, analog-style filtering and built-in chorus, delay and reverb effects. (★454, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>LinhNet1992/runpod-cli — ★454</title>
+      <link>https://github.com/LinhNet1992/runpod-cli</link>
+      <guid isPermaLink="true">https://github.com/LinhNet1992/runpod-cli</guid>
+      <category>AI tooling</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] Runpod Cli; command line tool for GPU cloud workloads; pod management, template deployment and volume operations. ML engineers and DevOps teams. (★454, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>kernelbit35/ludwig-ai — ★454</title>
+      <link>https://github.com/kernelbit35/ludwig-ai</link>
+      <guid isPermaLink="true">https://github.com/kernelbit35/ludwig-ai</guid>
+      <category>AI tooling</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] Trains and deploys custom ML models from tabular and text data with declarative config files in Ludwig AI. (★454, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>Querycomm1tdeploy/weave-wandb — ★454</title>
+      <link>https://github.com/Querycomm1tdeploy/weave-wandb</link>
+      <guid isPermaLink="true">https://github.com/Querycomm1tdeploy/weave-wandb</guid>
+      <category>Infrastructure</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[Infrastructure] For ML teams running many training runs, Weave Wandb is the tool that logs metrics, traces and artifacts and compares experiments in one dashboard. (★454, Rust, created 2026-12-22)</description>
+    </item>
+    <item>
+      <title>Hub-app85/baseten — ★453</title>
+      <link>https://github.com/Hub-app85/baseten</link>
+      <guid isPermaLink="true">https://github.com/Hub-app85/baseten</guid>
+      <category>AI tooling</category>
+      <pubDate>Thu, 24 Dec 2026 00:00:00 +0000</pubDate>
+      <description>[AI tooling] Baseten is a model inference platform for deploying and serving ML models. Supports dedicated model endpoints, GPU autoscaling, and Windows client tooling. (★453, Rust, created 2026-12-22)</description>
     </item>
   </channel>
 </rss>
